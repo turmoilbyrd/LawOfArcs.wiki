@@ -183,19 +183,19 @@ This is a special zone in the Common Law booklet. It contains a list of Edict ca
 
 The ambition display is a zone. It contains ambition markers and ambition boxes.
 
-**Ambition marker.** There are three ambition markers. Each of them has two sides. The blue side is the **lower side**; the orange side is the **higher side**. Each side shows two numbers. The big number on top is the **major power value**; the smaller number on the bottom is the **minor power value**. The major/minor power values on each markers and each faces are 9/5 and 5/3, 6/4 and 3/2, 4/2 and 2/0. 
+**Ambition marker.** There are three ambition markers. Each of them has two sides. The blue side is the **lower side**; the orange side is the **higher side**. Each side shows two numbers. The big number on top is the **major power value**; the smaller number on the bottom is the **minor power value**. The major/minor power values on each markers and each faces are 9/5 and 5/3, 6/4 and 3/2, 4/2 and 2/0.
 
-**Ambition box.** An ambition box is a zone. Each ambition box has an ambition name and a number. The ambition boxes available by default are Tycoon (2), Tyrant (3), Warlord (4), Keeper (5), Empath (6).
+**Ambition box.** An ambition box is a zone. Each ambition box has an ambition name and a number. The ambition boxes available by default are Tycoon (2), Tyrant (3), Warlord (4), Keeper (5), Empath (6). When an ambition box contains an ambition marker, its ambition is **declared**.
 
 ### Card Play Area
 
 The card play area is a zone. It contains the zero marker, the leading card zone, the following card zone, the action discard pile, and the resource limbo zone.
 
-**Leading card zone.** This holds up tco one card. The card in this zone is called the **leading card**. Its suit is called the **leading suit**.
+**Leading card zone.** This holds up to one card. The card in this zone is called the **leading card**. Its suit is called the **leading suit**.
 
 **Following card zone.**
 
-**Zero Marker.** The zero marker is a black cardboard with a "0" written on it. When the zero marker is placed on top of the leading card, the number of the leading card consdered "0".
+**Zero Marker.** The zero marker is a black cardboard with a "0" written on it. When the zero marker is placed on top of the leading card, the number of the leading card considered "0".
 
 **Action discard pile.** It is a hidden deck.
 
@@ -425,7 +425,7 @@ A chapter is the basic unit of Arcs game. A chapter consists of a number of roun
    2. Score ambitions. (In Act 3, also score grand ambitions.)
    3. Advance objectives that happen at the end of a chapter.
    4. Resolve effects that happen *after scoring*.
-2. **Clean Up & Flip Ambition Marker.** If Tyrant ambition was scored, return all captives. If Warlord ambition was scored, return all trophies. Flip the ambition marker that has the smallest number on the lower side. Return them to the ambition marker slots in descending order.
+2. **Clean Up & Flip Ambition Marker.** If Tyrant ambition was scored, return all captives. If Warlord ambition was scored, return all trophies. Flip the ambition marker that is on its lower side and has the smallest number, if any. Return ambition markers to the slots in descending order.
 3. **End Game or Advance Chapter.**
    1. **Check objective (c).** If a player's final objective is at “0”, the game ends.
    2. **Check threshold (b).** If a player's power score reaches the threshold, the game ends.
@@ -462,7 +462,7 @@ In campaign games, each A or B Fate has up to 2 Grand Ambitions in Act III. When
 ### Turn
 
 1. **Play a card.** Lead, Surpass, Copy, or Pivot.
-2. If the player is initiative player, they may declare the ambition on their leading card by placing the zero marker on the card; if the player is not initiative player, they may seize initiative. (*Some card allows a player to do both. In this case, they may do it in either order.*)
+2. Initiative player may place the zero marker on the leading card to declare the ambition on their leading card. Other players may  play a card to seize initiative. (*Some card allows a player to do both. In this case, they may do it in either order.*)
 3. **Prelude.** A player may takes any prelude actions of resources and cards.
   - **End of prelude.** Resources in resource limbo zone return to supplies.
 4. **Card actions.** Spend any pips emitted from the card to take standard actions or New Actions. These actions are considered child actions of the action in step 1.
@@ -647,9 +647,9 @@ A player can spend a resource to optionally take its prelude action.
 
 **Outraged resource.** A player cannot spend a resource to take its prelude action if it is outraged.
 
-#### New action
+#### New actions
 
-A **new action** is a replacement modifier for a standard action, written in the shorthand "New Action (Standard Action): effects...". When a player takes the standard action by spending an action pip or a resource, they may instead take the new action.
+A **new action** is a replacement modifier for a standard action, written in the shorthand "New Action (Standard Action): effects...". When a player takes the standard action by spending an action pip or a resource, they may instead apply the replacement modifier and take the new action.
 
 ### Other effects
 
@@ -662,6 +662,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 **Copy.** Play a card face-down into the follow card zone to emit a pip of the leading card.
 
 **Declare Ambition.** Place the ambition marker with the biggest number in an ambition box.
+- **Up to 3 ambitions.** Players cannot declare ambition if there is no ambition marker available.
 
 **Defend.** (*This effect does nothing by default. But some card rule may modify this effect.*)
 
