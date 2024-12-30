@@ -47,7 +47,7 @@ Arcs can be played by 2, 3, or 4 players. Each player has a color. The colors ar
 
 ### Identities
 
-A player can have identities. If a player has an identity, rules applying to that identity apply to the player.
+Players can have identities. If a player has an identity, rules applying to that identity apply to the player.
 
 **Titles (c).** Titles are identities represented by cards. A title card contains rules that apply to the title. A player has a title while the title card is their play area.
 
@@ -87,8 +87,6 @@ Flagship rider is an identity.
 
 **No building on map.** A Flagship rider cannot build buildings in building slots on the map.
 
-**Build Upgrade/Armor.** A Flagship rider can build buildings as Upgrade or Armor on their Flagship board, if the Flagship is in a system that meets the condition shown on the building slot. Players cannot build an Armor cannot if the Upgrade below it is damaged.
-
 **Flagship Raid-dice limit.** When a Flagship rider defends, attacker ignores the *Building-less Raid-dice limit*.
 
 ## Non-player Factions
@@ -121,7 +119,7 @@ Non-player Faction are not Players.
 
 **Defender.** The Free States can be chosen as defender.
 
-**Free-riding.** Players may activate controlled Free buildings, use a controlled Free starport to declare catapult move, and repair controlled Free buildings.
+**Free-riding.** Players can activate controlled Free buildings, use a controlled Free starport to declare catapult move, and repair controlled Free buildings.
 
 **Raiding.** Players can raid the Free State. When they do, if the battle system is a planet, they may spend exactly 1 key symbol per battle to gain 1 resource of the planet resource type. This is a steal action.
 
@@ -139,6 +137,8 @@ Non-player Faction are not Players.
 
 A zone is a place that can contain a piece or an object. A zone can contain other zones.
 
+**Empty.** A zone that contains nothing is **empty**.
+
 **Deck.** A deck is a zone that contains cards. The content of a deck is hidden and ordered.
 
 ### The Map
@@ -155,7 +155,7 @@ The Map is a zone.
 
 **Presence.** If a player or non-player faction has a Loyal piece in a system, they have **presence** in the system.
 
-**Building slot.** A building slot is a logical object. A building slot can contain a building.
+**Building slot.** A building slot is a zone that contains up to 1 building.
 
 ### The Court
 
@@ -163,15 +163,15 @@ The Court is a zone. The court contains the court deck, the card row, and the co
 
 **Court deck.** The content of the court deck is hidden information.
 
-**Base card row.** For 2 player game, this contains 3 card slots. For 3 and 4 player games, this contains 4 card slots.
+**Base card row.** For 2 player game, this contains 3 card slots. For 3 and 4 player games, this contains 4 card slots. In campaign game, this contains an extra card slot on the very left, containing the Imperial Council card.
 
-**Card slot.** Each card slot in the card row can contain a **base card** and a queue of attached cards. When a new card is attached to a base card, it is put at the end of the queue.
+**Card slot.** A card slot is a zone that contains up to 1 **base card** and a queue of attached cards. When a new card is attached to a base card, it is put at the end of the queue.
 
 **Attached cards.** Attached cards cannot be influenced. When a base card is secured, all of its attached cards are also secured simultaneously. (*Resolve When Secured triggers as simultaneous triggers*)
 
 **Removal.** When a base card is removed (*likely due to crisis*), if it has an attached card remaining, slide the first attached card down into its place. When an attached card is removed, cards that are behind it slide down into its place in the queue. Then move all the agents on the original card to the new card. If it has no attached card remaining, return all agents on it, then refill its card slot.
 
-**Imperial Council (c).** The base card row has an extra card slot on the very left, containing the **Imperial Council card**. The Imperial Council card has two sides, called the **In Session** side and **Council Decided** side. While the Imperial Council card is on its Council Decided side, it cannot be influenced or secured. When the Imperial Council card is secured, flip it to its Council Decided side and place it in the card play area, and it is not refilled.
+**Imperial Council card (c).** The Imperial Council card has two sides, called the **In Session** side and **Council Decided** side. While the Imperial Council card is on its Council Decided side, it cannot be influenced or secured. When the Imperial Council card is secured, flip it to its Council Decided side and place it in the card play area, and it is not refilled.
 
 **Discard pile.** The discard pile is a zone. It is public and ordered.
 
@@ -233,7 +233,7 @@ A play area is a zone. Each player has a play area. A play area contains the pla
 
 **Resource icons.** The number of **resource icon** a player has is the number of resource in their play area plus the number of guild cards of that resource type. 
 
-**Favor. (c)** A player can have Rival agents as favors.
+**Favor. (c)** Players can have Rival agents as favors.
 
 #### Player board
 
@@ -255,7 +255,7 @@ It is a temporary zone to hold tokens.
 
 #### Resource slots
 
-Resource slots are logical zones that contain tokens.
+A resource slot is a zones that contain up to 1 token.
 
 **Raid cost.** A resource slot may have a raid cost, denoted by at least one key symbol. The content of a resource slot with a raid cost can be stolen in a raid by spending key symbols.
 
@@ -275,7 +275,7 @@ Resource slots are logical zones that contain tokens.
 
 A Flagship board represents the internal state of a Flagship. It has two rows of building slots. Buildings on the lower row are **Upgrades**; buildings on the upper row are **Armor**.
 
-**Upgrade benefit.** If the Flagship board has a building in an Upgrade slot, that Upgrade shown on the [Flagship Upgrades ability card](https://cards.ledergames.com/card/ARCS-AID10A) is in effect, it is said the Flagship piece has that Upgrade. (*Damaged Upgrade still gives benefit.*)
+**Upgrade benefit.** If the Flagship board has a building in an Upgrade slot, that Upgrade rule shown on the [Flagship Upgrades ability card](https://cards.ledergames.com/card/ARCS-AID10A) is in effect. It is said the Flagship piece has that Upgrade. (*Damaged Upgrade still gives benefit.*)
 
 ### Pieces
 
@@ -289,11 +289,11 @@ The initiative marker is a wooden piece.
 
 **Unseized / Seized.** The initiative marker has two states, unseized or seized. The seized state is shown by lying down the initiative marker.
 
-**Initiative player.** The player who cseiurrently holds the initiative is also called the initiative player.
+**Initiative player.** The player who cseiurrently holds the initiative is the **initiative player**.
 
 #### Tokens
 
-**Attach.** Some tokens can be attached to other tokens. (*e.g. Seat tokens can be affixed to building tokens.*)
+**Attach.** Some tokens can be attached to other tokens. (*e.g. Seat tokens can be attached to building tokens.*)
 
 ##### Buildings
 
@@ -491,7 +491,7 @@ While a player takes a turn, they are the **acting player** of the turn.
 
 ### Resolve Council or Event (c)
 
-This phase only happen in campaign game. If the Imperial Council card is tucked in the card play area, resolve Council. Otherwise if any player played an Event card, resolve Event.
+This phase only happen in campaign game. If the Imperial Council card is placed in the card play area, resolve Council. Otherwise if any player played an Event card, resolve Event.
 
 #### Resolve Council
 
@@ -573,17 +573,19 @@ Standard action is an umbrella term for Build, Repair, Move, Tax, Battle, Influe
 
 Place a piece. If the system is blockaded, the piece is placed damaged. Otherwise the piece is placed fresh.
 
-**Build a building.** Players can build a building in an empty building slot in a system with presence.
+**Build a building.** Players can build a building in target empty building slot in a system with presence.
 
 **Build a ship.** Players can activate a Loyal starport to build a ship at the starport.
 
-**Build a ship using Flagship.** Players can activate a Flagship to build a ship.
+**Build a ship using Flagship.** Players can activate a Loyal Flagship to build a ship.
+
+**Build Upgrade/Armor.** A Flagship rider can build buildings as Upgrade or Armor on their Flagship board, if the Flagship is in a system that meets the condition shown on the building slot. Players cannot build an Armor cannot if the Upgrade below it is damaged.
 
 ##### Repair
 
-Transition a piece to the fresh state.
+Transition target piece to the fresh state.
 
-**Repair Loyal pieces.** Players can repair loyal pieces.
+**Repair Loyal pieces.** Players can repair Loyal pieces.
 
 **Repair a Flagship.** When a Flagship is repaired, instead repair 1 Upgrade or Armor.
 
@@ -614,7 +616,9 @@ Activate target to gain a resource.
 
 **Tax Loyal cities.** Players can tax Loyal cities.
 
-**Occupied rival cities can be taxed.** Players can tax rival cities under their control. When a player taxes a rival city, capture a rival agent from supply.
+**Tax occupied rival cities.** Players can tax rival cities under their control. When a player taxes a rival city, capture a rival agent from supply.
+
+**Tax like Loyal.** "Tax like loyal" is a shorthand for "tax ignoring control and don't capture agents". 
 
 **Implicit association.** When a Loyal piece of a player is taxed, they are also taxed.
 
@@ -645,13 +649,13 @@ When a player takes the battle action, they are the **attacker**.
 
 ##### Influence
 
-Place an agent on a base card in the Court.
+Place an agent on target base card in the Court.
 
 **Influence base card.** Players can influence any base card.
 
 ##### Secure
 
-1. Choose a base card in the Court.
+1. Choose target base card in the Court.
 2. Resolve its *When Secured* effects, if any.
 3. Capture rival agents on the card.
 4. Take the card.
@@ -667,7 +671,7 @@ A **prelude action** is written in the shorthand "Prelude: effects". The effect 
 
 ##### Resource prelude action
 
-A player can spend a resource to optionally take its prelude action.
+Players can spend a resource to optionally take its prelude action.
 
 * Material: Take a Build or Repair action.
 * Fuel: Take a Move action.
@@ -687,7 +691,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 ### Other effects
 
-**Activate.** Transition a piece to activated state.
+**Activate.** Transition target piece to activated state.
 
 **Be intercepted.** Hit attacking ships equal to the number of fresh defending ships.
 - **Flagship intercepts.** For a Flagship, if it doesn't have the "Defense Array" Upgrade, it instead deals no hit in intercept.
@@ -697,6 +701,8 @@ A **new action** is a replacement modifier for a standard action, written in the
 **Choose as defender.** Choose a player or a non-player faction. They defend. A player cannot choose themselves as defender.
 
 **Copy.** Play a card face-down into the follow card zone to emit a pip of the leading card.
+
+**Damage.** Short hand for "transition a fresh piece into the damaged state."
 
 **Deal hits.** Assign hits to pieces sequentially, hitting the pieces.
 
@@ -731,12 +737,12 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Harm.** Harm is an umbrella term for
 
-* choose a player as defender
-* hit a piece except by resolving a self-hit in battle, destroy a piece, damage a piece
+* choose target player as defender
+* hit a piece except by dealing a self-hit, destroy a piece, damage a piece
 
 - **Implicit association.** When a Loyal piece of a player is harmed, they are also harmed. 
 
-**Hit.** Damage a fresh piece, or destroy a damaged piece.
+**Hit.** Damage target fresh piece, or destroy target damaged piece.
 
 - **Hit a Flagship.** When a Flagship is hit, instead hit a piece on its Flagship board. An Upgrade cannot be hit if it there is an Armor above it. (*If the Flagship board is empty, nothing happens.*)
 
@@ -785,7 +791,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Roll dice.** Roll all dice simultaneously
 
-**Scrap.** Remove a piece from the game.
+**Scrap.** Remove target from the game.
 
 **Seize initiative.** Take the initiative marker if it is unseized. If you do so, it becomes seized.
 - **Play an extra card to seize.** After playing a card, once per turn, before taking any action, a player except the initiative player may play a card face down to seize initiative.
@@ -793,9 +799,9 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Spend.**
 
-- **Spend a resource.** Return a resource to its supply.
+- **Spend a resource.** Return target resource to its supply.
 
-**Steal.** Take a piece from another player's play area.
+**Steal.** Take target piece from another player's play area.
 
 **Surpass.** Play a card of the leading suit but higher in number than the leading card face-up into the follow card zone to emit the pips shown on the card.
 
@@ -804,4 +810,11 @@ A **new action** is a replacement modifier for a standard action, written in the
 **Take.** Transfer a piece into the acting player's play area.
 
 - **Take a resource.** Put a resource into the reception zone. Rearrange.
-- **Take as trophy.** Take a piece and place it in the trophy box.
+- **Take as trophy.** Take a piece and put it in the trophy box.
+
+## Glossary
+
+- **at**: in the same system as
+- **Verb A like B**: Perform the action verb on A, follow the same rule as B, but A is not B. Therefore, if an imperative says "Verb all B", it would not apply to A.
+- **Verb A as B**: Perform the action verb on A, follow the same rule as B. A counts as B. Therefore, if an imperative says "Verb all B", it would apply to A.
+- **X to Y**: To take Y action, the acting player must first take X action.
