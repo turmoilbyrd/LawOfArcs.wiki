@@ -87,7 +87,7 @@ Flagship rider is an identity.
 
 **No building on map.** A Flagship rider cannot build buildings in building slots on the map.
 
-**Build Upgrade/Armor.** A Flagship rider can build buildings as Upgrade or Armor on their Flagship board, if the Flagship is in a system that meets the condition shown on the building slot. Player cannot build an Armor cannot if the Upgrade below it is damaged.
+**Build Upgrade/Armor.** A Flagship rider can build buildings as Upgrade or Armor on their Flagship board, if the Flagship is in a system that meets the condition shown on the building slot. Players cannot build an Armor cannot if the Upgrade below it is damaged.
 
 **Upgrade benefit.** If the Flagship has a building in its Upgrade slot, that Upgrade is in effect, it is said the Flagship piece has that Upgrade. (*Damaged Upgrade still gives benefit.*)
 
@@ -185,7 +185,7 @@ In campaign game, cards can be added to the Common Law booklet, also known as th
 
 This is a special zone in the Common Law booklet. It contains a list of Edict cards, ordered by their Edict number in ascending order.
 
-**Multi-modal Policy.** If multiple Edict cards have the same Edict number, only one of them is considered in effect and may be resolved. When a player "changes policy", they choose one of them to be in effect.
+**Multi-modal Policy.** If multiple Edict cards have the same Edict number, only one of them is in effect and may be resolved. When a player "changes policy", they choose one of them to be in effect.
 
 ### Ambition Display
 
@@ -207,7 +207,7 @@ The card play area is a zone. It contains the zero marker, the leading card zone
 
 **Following card zone.**
 
-**Zero Marker.** The zero marker is a black cardboard with a "0" written on it. When the zero marker is placed on top of the leading card, the number of the leading card considered "0".
+**Zero Marker.** The zero marker is a black cardboard with a "0" written on it. When the zero marker is placed on top of the leading card, the number of the leading card is 0.
 
 **Action discard pile.** It is a hidden deck.
 
@@ -545,7 +545,7 @@ Resolve the following effects. These effects are considered to have no acting pl
 ### Determine Winner
 
 1. **Check final objectives (c).** If a player has final objective marker at “0” and has at least 1 Power, the player wins the game. If multiple players satisfy the condition, consider only these players for step 2. Otherwise, consider all players for step 2.
-2. **Check power scores.** For the players considered victory, the player with highest power wins the game.
+2. **Check power scores.** For the players eligible for victory, the player with highest power wins the game.
 3. **Campaign tiebreaker. (c)** In campaign game, break ties for highest power in favor of “A” Fates over “B” Fates, and “B” Fates over “C” Fates.
 4. **Final tiebreaker.** If there is still a tie, break tie in turn order. 
 
