@@ -111,6 +111,8 @@ Non-player Faction are not Players.
 
 **Pieces.** The Blight has 24 blight tokens.
 
+**Empty supply.** If a Blight must be placed but the supply is empty, take it from the player with the most Blight trophies.
+
 **Defender.** The Blight can be chosen as defender.
 
 ### The Free States (c)
