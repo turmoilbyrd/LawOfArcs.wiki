@@ -655,6 +655,8 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Activate.** Transition a piece to activated state.
 
+**Be intercepted.** Hit attacking ships equal to the number of fresh defending ships.
+
 **Capture.** Take a piece and place it in the captive box.
 
 **Choose as defender.** Choose a player or a non-player faction. They defend. A player cannot choose themselves as defender.
