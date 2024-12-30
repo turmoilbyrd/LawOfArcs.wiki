@@ -571,7 +571,7 @@ Standard action is an umbrella term for Build, Repair, Move, Tax, Battle, Influe
 
 ##### Build
 
-Place a piece. If the system is blockaded, the piece is placed damaged. Otherwise the piece is placed fresh.
+Place a piece. If the system is blockaded for the acting player, the piece is placed damaged. Otherwise the piece is placed fresh.
 
 **Build a building.** Players can build a building in target empty building slot in a system with presence.
 
@@ -606,7 +606,7 @@ Transition target piece to the fresh state.
 
 **Planet stops catapult move.** Planets end catapult move.
 
-**Blockade stops catapult move.** A gate controlled by a Rival ends catapult move.
+**Rival control stops catapult move.** A gate controlled by a Rival ends catapult move.
 
 ##### Tax
 
