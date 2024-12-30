@@ -89,8 +89,6 @@ Flagship rider is an identity.
 
 **Build Upgrade/Armor.** A Flagship rider can build buildings as Upgrade or Armor on their Flagship board, if the Flagship is in a system that meets the condition shown on the building slot. Players cannot build an Armor cannot if the Upgrade below it is damaged.
 
-**Upgrade benefit.** If the Flagship has a building in its Upgrade slot, that Upgrade is in effect, it is said the Flagship piece has that Upgrade. (*Damaged Upgrade still gives benefit.*)
-
 **Flagship Raid-dice limit.** When a Flagship rider defends, attacker ignores the *Building-less Raid-dice limit*.
 
 ## Non-player Factions
@@ -276,6 +274,8 @@ Resource slots are logical zones that contain tokens.
 #### Player board
 
 A Flagship board represents the internal state of a Flagship. It has two rows of building slots. Buildings on the lower row are **Upgrades**; buildings on the upper row are **Armor**.
+
+**Upgrade benefit.** If the Flagship board has a building in an Upgrade slot, that Upgrade shown on the [Flagship Upgrades ability card](https://cards.ledergames.com/card/ARCS-AID10A) is in effect, it is said the Flagship piece has that Upgrade. (*Damaged Upgrade still gives benefit.*)
 
 ### Pieces
 
