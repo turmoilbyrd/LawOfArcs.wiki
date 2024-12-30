@@ -708,7 +708,9 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Flip the Imperial Council to In Session.** If the Imperial Council card is on its Council Decided side, flip it to In Session side. If the card is placed in the card play area, return it to Court. 
 
-**Gain**. Take from its supply (resource) or its deck (card).
+**Gain**.
+- **Gain a resource.** Take a resource from its supply
+- **Gain a card.** Take a card from its deck.
 
 **Give.** Transfer a piece into another player's play area.
 
@@ -721,7 +723,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 - **Implicit association.** When a Loyal piece of a player is harmed, they are also harmed. 
 
-**Hit.** Damage a fresh piece. Or destroy a damaged piece.
+**Hit.** Damage a fresh piece, or destroy a damaged piece.
 
 - **Hit a Flagship.** When a Flagship is hit, instead hit a piece on its Flagship board. An Upgrade cannot be hit if it there is an Armor above it. (*If the Flagship board is empty, nothing happens.*)
 
@@ -770,7 +772,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Roll dice.** Roll all dice simultaneously
 
-**Scrap.** Remove a piece or card from the game.
+**Scrap.** Remove a piece from the game.
 
 **Seize initiative.** Take the initiative marker if it is unseized, and transfer it to the seized state.
 - **Play an extra card to seize.** After playing a card, once per turn, before taking any action, a player except the initiative player may play a card face down to seize initiative.
