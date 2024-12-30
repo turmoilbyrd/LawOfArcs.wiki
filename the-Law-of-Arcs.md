@@ -311,7 +311,7 @@ Buildings are triangle tokens.
 
 Blight are round tokens.
 
-**Touth.** Blight are tough.
+**Tough.** Blight are tough.
 
 **Damaged.** Blight can be damaged or fresh.
 
@@ -350,7 +350,7 @@ Each suit correspond to different actions that can be taken by spending its pips
 
 ##### Number and ambition
 
-The number of the cards correspond to which ambition the initiative player can declare by playing the card and placing the zero marker on it.
+The number of the cards correspond to which ambition the initiative player can declare.
 
 - 2: Tycoon
 - 3: Tyrant
@@ -469,22 +469,22 @@ For each declared ambition,
 
 #### Scoring Grand Ambitions (c)
 
-In campaign games, each A or B Fate has up to 2 Grand Ambitions in Act III. When the condition of a Grand Ambition is met, it is said to be **fulfilled**. Fulfilling one Grand Ambition at end of chapter 1/2/3/4 awards 2/3/4/5 power, and fulfilling two Grand Ambitions at end of chapter 1/2/3/4 awards 4/8/14/20 power. (*Fulfulling more awards no additional point.*)
+In campaign games, each A or B Fate has up to 2 Grand Ambitions in Act III. When the condition of a Grand Ambition is met, it is said to be **fulfilled**. Fulfilling one Grand Ambition at end of chapter 1/2/3/4 awards 2/3/4/5 power, and fulfilling two Grand Ambitions at end of chapter 1/2/3/4 awards 4/8/14/20 power. (*Fulfilling more awards no additional point.*)
 
 ### Round
 
-1. Initiative player pass initiative or takes a turn. If the player has no card, they must pass initiative. Repeat step 1 for the next initiative player. If all players pass initiative in a row, all players discard their hand and enter the End of Chapter phase.
+1. Initiative player must either pass initiative or take a turn. If the player's hand is empty, they must pass initiative. Repeat step 1 for the next initiative player. If all players whose hand are non-empty pass initiative consecutively, all players discard all cards in their hand and enter the End of Chapter phase.
 2. Clockwise, each player who has a card in hand takes a turn.
-3. **Check Initiative.** If initiative was seized, it becomes unseized. Otherwise, initiative is given to the player who surpassed with the highest card. If nobody surpassed, the initiative player keeps the initaitive.
+3. **Check Initiative.** If initiative was seized, it becomes unseized. Otherwise, initiative is given to the player who surpassed with the highest card. If nobody surpassed, the initiative player keeps the initiative.
 4. **Resolve Council or Event (c)**
 5. **Discard Cards & Check for New Round.** Discard all cards in the leading card zone and following card zone face-down into the action discard pile. If any players have any action cards left in their hand, start the next round. Otherwise, enter the End of Chapter phase.
 
 ### Turn
 
-When the player takes a turn, they are the **acting player** of the turn.
+While a player takes a turn, they are the **acting player** of the turn.
 
 1. **Play a card.** Acting player must Lead, Surpass, Copy, or Pivot.
-2. Initiative player may place the zero marker on the leading card to declare the ambition on their leading card. Other players may  play a card to seize initiative. (*Some card allows a player to do both. In this case, they may do it in either order.*)
+2. Initiative player may declare the ambition on their leading card. Other players may play a card to seize initiative. (*Some card allows a player to do both. In this case, they may do it in either order.*)
 3. **Prelude.** Acting player can takes any prelude actions of resources and cards.
   - **End of prelude.** Return resources in resource limbo zone to supplies.
 4. **Card actions.** Acting player can spend any pips emitted from the card to take standard actions or New Actions. These actions are child actions of the action in step 1.
@@ -533,7 +533,7 @@ Any player may take any negotiation actions targeting a Rival with their consent
 
 **Multipart negotiations.** Players may agree among themselves to simultaneously take any number of Negotiation actions that can be resolved immediately.
 
-**Ending Summit.** If there is no negoatition underway, the Speaker can count down from five seconds. If no one starts negotiating, the Summit ends.
+**Ending Summit.** If there is no negotiation underway, the Speaker can count down from five seconds. If no one starts negotiating, the Summit ends.
 
 ### Edict (c)
 
@@ -620,7 +620,9 @@ Activate target to gain a resource.
 
 ##### Battle
 
-1. **Choose battle system and attacking ships.** Choose a system as the **battle system**. All Loyal ships in the battle system are **attacking ships**.
+When a player takes the battle action, they are the **attacker**.
+
+1. **Choose battle system and attacking ships.** Attacker chooses a system as the **battle system**. All Loyal ships in the battle system are **attacking ships**.
 2. **Choose Defender.** Choose a player or non-player faction with presence in the battle system as defender. Loyal ships of the defender in the battle system are **defending ships**. Other Loyal pieces of the defender in the battle system are also **defending pieces**.
 3. **Collect Dice.** For each attacking ship, attacker may collect up to 1 battle die.
 4. **Roll and Resolve Dice.**
@@ -630,8 +632,6 @@ Activate target to gain a resource.
    4. If any attacking ship is not destroyed, attacker may spend key symbols to steal from defender.
 
 **Raid.** **Raid** is a short hand for "Battle and collect raid dices".
-
-**Attacker and defender.** The acting player of the battle action is also called the **attacker**.
 
 **Flagship collects battle dice.** For a Flagship, instead collects battle dice up to its number of fresh starports on its Flagship board.
 
@@ -702,8 +702,9 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 - **Deal hits to tough pieces.** Players must deal 2 hits to a tough piece to hit it.
 
-**Declare Ambition.** Place the ambition marker with the biggest number in an ambition box.
-- **Up to 3 ambitions.** Players cannot declare ambition if there is no ambition marker available.
+**Declare Ambition.**
+1. Place the ambition marker with the biggest number in an ambition box. Players cannot declare ambition if there is no ambition marker available.
+2. Place the zero marker on the leading card.
 
 **Defend.** (*This effect does nothing by default. But some card rule may modify this effect.*)
 
@@ -786,7 +787,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Scrap.** Remove a piece from the game.
 
-**Seize initiative.** Take the initiative marker if it is unseized, and transfer it to the seized state.
+**Seize initiative.** Take the initiative marker if it is unseized. If you do so, it becomes seized.
 - **Play an extra card to seize.** After playing a card, once per turn, before taking any action, a player except the initiative player may play a card face down to seize initiative.
 - **Surpass with a 7 to seize.** When a player surpasses with a 7, they seizes initiative.
 
