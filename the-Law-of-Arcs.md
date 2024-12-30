@@ -2,7 +2,7 @@
 
 **Structure of a rule.** Each paragraph in this document is a rule. Each rule have a title, written in bold. Each rule may have a paragraph. The rules form a forest structure, which allows each rule to be indexed with a unique number. Bold words in a paragraph are **definitions**.
 
-**Game mode annotation.** Arcs has a few **game modes**, the base game and the campaign game. A rule may only be in effect in a game mode. If a rule is only in effect in one of the game mode, its title will be notated. The annotations are: (b) for base game, (c) for campaign game, (2p) for 2 player game, (opt) for optional rule. This annotation is not part of a rule's title.
+**Game mode annotation.** Arcs has a few **game modes**, the base game and the campaign game. Some rule are only in effect in one of the game modes. If so, its title will be annotated as: (b) for base game, (c) for campaign game, (2p) for 2 player game, (4p) for 4 player game, (opt) for optional rule. This annotation is not part of a rule's title.
 
 **Clarifications**. Clarifications are text written in italics and parentheses (*like this*) that clarifies a rule, but are not part of the rule. (*This document will be functionally the same if all clarifications are removed.*)
 
@@ -67,8 +67,6 @@ Regent is a title.
 
 **Command the Imperial Fleet.** On their turn, a regent controls empire-controlled systems. A Regent can move and repair imperial ships, battle with imperial ships, and build at imperial ships. When a regent attacks in battle, they may choose Imperial ships in the battle system as attacking ships. When a regent battles another regent, the attacker may choose any imperial ships in the battle system as attacking ships, the rest adds to defending ships, ignoring Imperial Fleet protection.
 
-**Safe Passage.** Empire-controlled gates don't end catapult move for Regents.
-
 **Imperial Fleet protection.** When a regent defends in battle, Imperial ships are defending ships. 
 
 **Presence Law.** Regents cannot Command the Imperial Fleet unless they have presence in the system.
@@ -80,6 +78,8 @@ Regent is a title.
 #### Outlaw (c)
 
 Outlaw is a title.
+
+**No Safe Passage.** Empire-controlled gates end catapult move for Outlaws.
 
 #### Flagship rider (c)
 
@@ -281,6 +281,8 @@ A Flagship board represents the internal state of a Flagship. It has two rows of
 
 **Fresh / Damaged.** Some pieces has a **damaged** state. A piece that has a damaged state but is not damaged is **fresh**.
 
+**Tough.** Some pieces are tough.
+
 #### Initiative marker
 
 The initiative marker is a wooden piece.
@@ -309,9 +311,11 @@ Buildings are triangle tokens.
 
 Blight are round tokens.
 
+**Touth.** Blight are tough.
+
 **Damaged.** Blight can be damaged or fresh.
 
-**Stops catapult.** A gate containing Blight ends catapult move.
+**Stops catapult.** Blight in a gate end catapult move.
 
 #### Ships
 
@@ -477,11 +481,13 @@ In campaign games, each A or B Fate has up to 2 Grand Ambitions in Act III. When
 
 ### Turn
 
-1. **Play a card.** Lead, Surpass, Copy, or Pivot.
+When the player takes a turn, they are the **acting player** of the turn.
+
+1. **Play a card.** Acting player must Lead, Surpass, Copy, or Pivot.
 2. Initiative player may place the zero marker on the leading card to declare the ambition on their leading card. Other players may  play a card to seize initiative. (*Some card allows a player to do both. In this case, they may do it in either order.*)
-3. **Prelude.** A player may takes any prelude actions of resources and cards.
-  - **End of prelude.** Resources in resource limbo zone return to supplies.
-4. **Card actions.** Spend any pips emitted from the card to take standard actions or New Actions. These actions are child actions of the action in step 1.
+3. **Prelude.** Acting player can takes any prelude actions of resources and cards.
+  - **End of prelude.** Return resources in resource limbo zone to supplies.
+4. **Card actions.** Acting player can spend any pips emitted from the card to take standard actions or New Actions. These actions are child actions of the action in step 1.
 
 ### Resolve Council or Event (c)
 
@@ -523,7 +529,7 @@ Any player may take any negotiation actions targeting a Rival with their consent
 - **Cede Control.** Replace 1 Loyal piece on the map with 1 Rival piece of that type. A player cannot replace a Loyal building this way if there is a Loyal ship in its system. A player cannot replace their last city, last starport, or last ship on the map.
 - **Delegate Authority.** Replace 1 Loyal agent on a card in the Court with a Rival agent.
 - **Transfer Asset.** Give 1 captive, trophy, favor, or resource to a Rival. If it is their Loyal piece, return it to their supply. Forcing a player to give a resource with Return Favors costs Favors equal to its raid cost.
-- **Invite to Empire.** The First Regent can take this action. Flip an Outlaw's title card to Regent.
+- **Invite to Empire.** Players other than the First Regent cannot take this action. Make an Outlaw a Regent.
 
 **Multipart negotiations.** Players may agree among themselves to simultaneously take any number of Negotiation actions that can be resolved immediately.
 
@@ -586,11 +592,11 @@ Transition a piece to the fresh state.
 1. **Choose starting system.** Choose a system to move from.
 2. **Use to Declare Catapult move.** Use a target in the starting system to declare catapult move.
 3. **Take a move.** Choose a subset of pieces in the starting system as moving pieces. Choose a destination system. Transfer the moving pieces from the starting system to the destination system.
-4. If Catapult move was declared in step 3, check if the destination system ends catapult move. If not, the player may return to step 3.
+4. If Catapult move was declared in step 3, check if the destination system or something in the destination system ends catapult move. If not, the player may return to step 3.
 
 **Move Loyal ships.** Players can choose Loyal ships as moving pieces.
 
-**Move to adjacent system.** Pieces can take a move into an adjacent system.
+**Move to adjacent system.** Players can move pieces into an adjacent system.
 
 **Loyal starports enables catapult move.** Players can use Loyal starports to declare catapult move.
 
@@ -614,14 +620,14 @@ Activate target to gain a resource.
 
 ##### Battle
 
-1. **Choose battle system and attacking ships.** Choose a system as the **battle system**. All Loyal ships in the battle system are attacking ships.
-2. **Choose Defender.** Choose a player or non-player faction with presence in the battle system as defender. Loyal ships of the defender in the battle system are defending ships. Other Loyal pieces of the defender in the battle system are also defending pieces.
-3. **Collect Dice.** For each attacking ship, you may collect a battle dice.
+1. **Choose battle system and attacking ships.** Choose a system as the **battle system**. All Loyal ships in the battle system are **attacking ships**.
+2. **Choose Defender.** Choose a player or non-player faction with presence in the battle system as defender. Loyal ships of the defender in the battle system are **defending ships**. Other Loyal pieces of the defender in the battle system are also **defending pieces**.
+3. **Collect Dice.** For each attacking ship, attacker may collect up to 1 battle die.
 4. **Roll and Resolve Dice.**
-   1. Roll the collected battle dice.
-   2. For each self-hits symbol, hit an attacking ship. If you rolled any number of intercept symbol, you are intercepted.
-   3. For each hit symbol, hit a defending piece, ships first. For each building hit symbol, hit a defending building.
-   4. If any attacking ship is not destroyed, acting player may spend key symbols to steal from defender.
+   1. Attacker rolls the collected battle dice.
+   2. Attacker deals self-hits to attacking ships. If the attacker rolled any number of intercept symbol, they are intercepted.
+   3. Attacker deals hits to defending piece, ships first, and deal building hits to defending building. Treat this as one single effect.
+   4. If any attacking ship is not destroyed, attacker may spend key symbols to steal from defender.
 
 **Raid.** **Raid** is a short hand for "Battle and collect raid dices".
 
@@ -629,7 +635,9 @@ Activate target to gain a resource.
 
 **Flagship collects battle dice.** For a Flagship, instead collects battle dice up to its number of fresh starports on its Flagship board.
 
-**Hit Flagship.** When a Flagship is defending, attacker deal hits to Upgrades and Armors like buildings. (*Hit must be dealt to non-Flagship ships first. Building hit can be dealt to Upgrade and Armor.*)
+**Attacking Flagship takes hits.** When a Flagship is attacking, attacker deals self-hits to it like ships.
+
+**Defending Flagship takes hits.** When a Flagship is defending, attacker deals hits to the it like buildings. (*Hit must be dealt to non-Flagship ships first. Building hit can be dealt to the Flagship.*)
 
 **Raid building.** Players can raid if there is any defending buildings.
 
@@ -637,7 +645,7 @@ Activate target to gain a resource.
 
 ##### Influence
 
-Place an agent on base card in the Court.
+Place an agent on a base card in the Court.
 
 **Influence base card.** Players can influence any base card.
 
@@ -690,6 +698,10 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Copy.** Play a card face-down into the follow card zone to emit a pip of the leading card.
 
+**Deal hits.** Assign hits to pieces sequentially, hitting the pieces.
+
+- **Deal hits to tough pieces.** Players must deal 2 hits to a tough piece to hit it.
+
 **Declare Ambition.** Place the ambition marker with the biggest number in an ambition box.
 - **Up to 3 ambitions.** Players cannot declare ambition if there is no ambition marker available.
 
@@ -729,7 +741,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Lead.** Play a card face-up into the leading card zone to emit all the pips shown on the card.
 
-**Leave the Empire.** Flip your Regent title card to Outlaw. If you are the First Regent, give the First Regent tile to the Regent with the most Power. Resources stay in the Imperial Trust. If there are no other Regents, return all resources from the Imperial Trust to the supply, lose 1 Power per resource returned, and place the First Regent tile in the supply.
+**Leave the Empire.** Outlaws cannot take this action. Become an Outlaw. If you are the First Regent, give the First Regent tile to the Regent with the most Power. Resources stay in the Imperial Trust. If there are no other Regents, return all resources from the Imperial Trust to the supply, lose 1 Power per resource returned, and place the First Regent tile in the supply.
 
 **Pass initiative.** Give the initiative marker to the next other player clockwise who has a card in hand. If none exists, keep the initaitve.
 
