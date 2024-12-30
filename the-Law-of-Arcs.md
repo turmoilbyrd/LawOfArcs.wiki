@@ -67,7 +67,7 @@ Regent is a title.
 
 **Command the Imperial Fleet.** On their turn, a regent controls empire-controlled systems. A Regent can move and repair imperial ships, battle with imperial ships, and build at imperial ships. When a regent attacks in battle, they may choose Imperial ships in the battle system as attacking ships. When a regent battles another regent, the attacker may choose any imperial ships in the battle system as attacking ships, the rest adds to defending ships, ignoring Imperial Fleet protection.
 
-**Safe Passage.** Empire-controlled gates stop catapult move of Outlaws.
+**Safe Passage.** Empire-controlled gates don't end catapult move for Regents.
 
 **Imperial Fleet protection.** When a regent defends in battle, Imperial ships are defending ships. 
 
@@ -103,7 +103,7 @@ Non-player Faction are not Players.
 
 1. The Empire controls any system that has any fresh Imperial ship, ignoring player control. The systems controlled by the Empire are called **Empire-controlled** systems.
 
-2. When an Imperial ship is in a catapult move, Regent control of gates don't stop catapult move.
+2. When an Imperial ship is in a catapult move, gates controlled by Rival Regents don't end catapult move.
 
 **The First Regent.** Up to one player is the **First Regent**.
 
@@ -299,7 +299,7 @@ Blight are round tokens.
 
 **Damaged.** Blight can be damaged or fresh.
 
-**Stops catapult.** Blight in a gate stops catapult movement.
+**Stops catapult.** A gate containing Blight ends catapult move.
 
 #### Ships
 
@@ -572,7 +572,7 @@ Transition a piece to the fresh state.
 1. **Choose starting system.** Choose a system to move from.
 2. **Use to Declare Catapult move.** Use a target in the starting system to declare catapult move.
 3. **Take a move.** Choose a subset of pieces in the starting system as moving pieces. Choose a destination system. Transfer the moving pieces from the starting system to the destination system.
-4. If Catapult move was declared in step 3, check if the catapult move is stopped. If not, the player may repeat return to 4.
+4. If Catapult move was declared in step 3, check if the destination system ends catapult move. If not, the player may return to step 3.
 
 **Move Loyal ships.** Players can choose Loyal ships as moving pieces.
 
@@ -582,9 +582,9 @@ Transition a piece to the fresh state.
 
 **Cannot catapult move.** Some pieces cannot catapult move. They cannot be chosen as moving pieces if you declared catapult move in step 2. (*Even if the catapult move ends at an adjacent system.*)
 
-**Planet stops catapult move.** If the destination system is a planet, stop catapult move.
+**Planet stops catapult move.** Planets end catapult move.
 
-**Blockade stops catapult move.** If the destination system is a gate controlled by a Rival, stop catapult move.
+**Blockade stops catapult move.** A gate controlled by a Rival ends catapult move.
 
 ##### Tax
 
