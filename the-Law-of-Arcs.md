@@ -348,9 +348,9 @@ The number of the cards correspond to which ambition the initiative player can d
 
 ##### Event cards (c)
 
-Event cards are used in campaign game. They don't have pips. They can only be played face-up in the follow card zone.
+Event cards are used in campaign game. They don't have pips, suit, or number. They can only be played face-up in the follow card zone.
 
-**Pips.** An event card emits no pips if another Event card has been played this round, or the Imperial Council card is secured and placed in the card play area. Otherwise, it emits the same pips as the leading card.
+**Pips.** An event card emits no pips if another Event card has been played this round, or the Imperial Council card is secured and placed in the card play area prior to the card being played. Otherwise, it emits the same pips as the leading card.
 
 **Must pass.** Because Event cards can not be played as the leading card, if an initiative player has only Event cards in hand, they must pass.
 
