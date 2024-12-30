@@ -87,7 +87,7 @@ Flagship rider is an identity.
 
 **No building on map.** A Flagship rider cannot build buildings in building slots on the map.
 
-**Build Upgrade/Armor.** A Flagship rider can build buildings as Upgrade or Armor on their Flagship board, if the Flagship is in a system that meets the condition shown on the building slot. An Armor cannot build build if the Upgrade below it is damaged.
+**Build Upgrade/Armor.** A Flagship rider can build buildings as Upgrade or Armor on their Flagship board, if the Flagship is in a system that meets the condition shown on the building slot. Player cannot build an Armor cannot if the Upgrade below it is damaged.
 
 **Upgrade benefit.** If the Flagship has a building in its Upgrade slot, that Upgrade is in effect, it is said the Flagship piece has that Upgrade. (*Damaged Upgrade still gives benefit.*)
 
