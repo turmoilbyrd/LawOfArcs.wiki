@@ -818,3 +818,4 @@ A **new action** is a replacement modifier for a standard action, written in the
 - **Verb A like B**: Perform the action verb on A, follow the same rule as B, but A is not B. Therefore, if an imperative says "Verb all B", it would not apply to A.
 - **Verb A as B**: Perform the action verb on A, follow the same rule as B. A counts as B. Therefore, if an imperative says "Verb all B", it would apply to A.
 - **X to Y**: To take Y action, the acting player must first take X action.
+- **Y by X**: Same as above.
