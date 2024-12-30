@@ -191,7 +191,7 @@ The ambition display is a zone. It contains ambition markers and ambition boxes.
 
 **Ambition marker.** There are three ambition markers. Each of them has two sides. The blue side is the **lower side**; the orange side is the **higher side**. Each side shows two numbers. The big number on top is the **major power value**; the smaller number on the bottom is the **minor power value**. The major/minor power values on each markers and each faces are 9/5 and 5/3, 6/4 and 3/2, 4/2 and 2/0.
 
-**Ambition box.** An ambition box is a zone. Each ambition box has an ambition name and a number. The ambition boxes available by default are Tycoon (2), Tyrant (3), Warlord (4), Keeper (5), Empath (6). When an ambition box contains an ambition marker, its ambition is **declared**.
+**Ambition box.** An ambition box is a zone. Each ambition box has an ambition name and a number. These ambition boxes are available: Tycoon (2), Tyrant (3), Warlord (4), Keeper (5), Empath (6). When an ambition box contains an ambition marker, its ambition is **declared**.
 
 ### Hand
 
@@ -541,7 +541,7 @@ Resolve each card in the Edict row in ascending order.
 
 ### Crisis (c)
 
-Resolve the following effects. These effects have no acting player by default.
+Resolve the following effects. These effects have no acting player.
 
 1. **Blight Crises.** Resolve a Blight Crisis effect in each system with Blight.
 2. **Fate Crises.** In turn order, resolve the crisis box of all cards in a player's play area.
