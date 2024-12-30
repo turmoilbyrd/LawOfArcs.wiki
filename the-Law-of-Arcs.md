@@ -125,7 +125,7 @@ Non-player Faction are not Players.
 
 **Free-riding.** Players may activate controlled Free buildings, use a controlled Free starport to declare catapult move, and repair controlled Free buildings.
 
-**Raiding.** Players can raid the Free State. When they do, if the battle system is a planet, they may spend exactly 1 key symbol per battle to gain 1 resource of the planet resource type. This is also considered a steal action.
+**Raiding.** Players can raid the Free State. When they do, if the battle system is a planet, they may spend exactly 1 key symbol per battle to gain 1 resource of the planet resource type. This is a steal action.
 
 ### The Merchant (2p)
 
@@ -481,7 +481,7 @@ In campaign games, each A or B Fate has up to 2 Grand Ambitions in Act III. When
 2. Initiative player may place the zero marker on the leading card to declare the ambition on their leading card. Other players may  play a card to seize initiative. (*Some card allows a player to do both. In this case, they may do it in either order.*)
 3. **Prelude.** A player may takes any prelude actions of resources and cards.
   - **End of prelude.** Resources in resource limbo zone return to supplies.
-4. **Card actions.** Spend any pips emitted from the card to take standard actions or New Actions. These actions are considered child actions of the action in step 1.
+4. **Card actions.** Spend any pips emitted from the card to take standard actions or New Actions. These actions are child actions of the action in step 1.
 
 ### Resolve Council or Event (c)
 
@@ -535,7 +535,7 @@ Resolve each card in the Edict row in ascending order.
 
 ### Crisis (c)
 
-Resolve the following effects. These effects are considered to have no acting player by default.
+Resolve the following effects. These effects have no acting player by default.
 
 1. **Blight Crises.** Resolve a Blight Crisis effect in each system with Blight.
 2. **Fate Crises.** In turn order, resolve the crisis box of all cards in a player's play area.
@@ -610,7 +610,7 @@ Activate target to gain a resource.
 
 **Occupied rival cities can be taxed.** Players can tax rival cities under their control. When a player taxes a rival city, capture a rival agent from supply.
 
-**Implicit association.** When a Loyal piece of a player is taxed, they are also considered to be taxed.
+**Implicit association.** When a Loyal piece of a player is taxed, they are also taxed.
 
 ##### Battle
 
@@ -719,7 +719,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 * choose a player as defender
 * hit a piece except by resolving a self-hit in battle, destroy a piece, damage a piece
 
-- **Implicit association.** When a Loyal piece of a player is harmed, they are also considered to be harmed. 
+- **Implicit association.** When a Loyal piece of a player is harmed, they are also harmed. 
 
 **Hit.** Damage a fresh piece. Or destroy a damaged piece.
 
