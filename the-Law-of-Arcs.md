@@ -1,12 +1,10 @@
-# the Law of Arcs
-
 ## Golden Rules
 
 **Structure of a rule.** Each paragraph in this document is a rule. Each rule have a title, written in bold. Each rule may have a paragraph. The rules form a forest structure, which allows each rule to be indexed with a unique number. Bold words in a paragraph are **definitions**.
 
 **Game mode annotation.** Arcs has a few **game modes**, the base game and the campaign game. A rule may only be in effect in a game mode. If a rule is only in effect in one of the game mode, its title will be notated. The annotations are: (b) for base game, (c) for campaign game, (2p) for 2 player game, (opt) for optional rule. This annotation is not part of a rule's title.
 
-**Clarifications****.** Clarifications are text written in italics and parentheses (*like this*) that clarifies a rule, but are not part of the rule. (*This document will be functionally the same if all clarifications are removed.*)
+**Clarifications**. Clarifications are text written in italics and parentheses (*like this*) that clarifies a rule, but are not part of the rule. (*This document will be functionally the same if all clarifications are removed.*)
 
 **Classes of rules.**
 
