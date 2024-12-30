@@ -9,7 +9,7 @@
 **Classes of rules.**
 
 1. **Definition.** This rule defines a term.
-2. **Imperative.** This rule defines an effect that must be executed. It may refer to a player who must execute it.
+2. **Imperative.** This rule defines an effect that must be executed. (*Some will use the word "must".*) It may refer to a player who must execute it.
 3. **Permission / Prohibition.** A permission contains the word "may". A prohibition typically contains the word "cannot". Players can choose to take the action defined in a permission, and must not take the action defined in a prohibition.
 4. **Trigger.** This rule defines a **condition**, followed by an imperative or a permission / prohibition. Some condition check a game state using "if", in which case the trigger happens immediately when this game state occurs. Some condition check for an effect using "when". Then the trigger is a modifier.
    1. **Modifier.** A modifier is a trigger whose condition checks for an effect.
