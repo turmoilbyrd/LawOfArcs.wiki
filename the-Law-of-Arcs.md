@@ -17,7 +17,7 @@
    3. **No self-triggering.** If a card contains a modifier for secure, the action that secures the card does not trigger this modifier.
    2. **Replacement modifier.** Some modifiers have the structure "When A, instead B". If it applies, the new effect B replaces the original effect A that triggered the modifier. The parent effect of A is still the parent effect of B. Other modifiers that check for effect A no longer apply. Instead, modifiers that check for effect B apply.
 
-**Combining rules.** If two rules that are in effect contradict, one must supersede the other. If a rule is superseded, it is no longer in effect. A rule written on a card supersedes a rule written in this document, but a rule that uses the term "cannot" is absolute. An absolute rule supersedes other rules, unless another rule uses the term "ignore" and refer to its title.
+**Combining rules.** If two rules that are in effect contradict, one must supersede the other. If a rule is superseded, it is no longer in effect. A rule written on a card supersedes a rule written in this document, and a rule that uses the term "instead" supersedes a rule that does not, but a rule that uses the term "cannot" is absolute. An absolute rule supersedes other rules, unless another rule uses the term "ignore" and refer to its title.
 
 **The Law.** The combination of all rules that are in effect is **the Law of Arcs**, or **the Law** for short. Players must follow the Law.
 
@@ -29,7 +29,7 @@
 
 **Piece Limits.** All component supplies are limited, unless explicitly defined as **unlimited**.
 
-**Placeholder.** If an action used a placeholder for a piece, replace it with the real piece the moment it becomes available in supply.
+**Placeholder.** If an action used a placeholder for a piece, replace it with the real piece as soon as its supply becomes available.
 
 **Do as Many as Possible.** If an imperative requires a player to place or return more pieces than possible, do the maximum possible.
 
@@ -41,7 +41,7 @@
 
 Arcs can be played by 2, 3, or 4 players. Each player has a color. The colors are Red, White, Yellow, and Blue. Throughout the game, players take turns and execute actions that change the game state. At the end of game, one player becomes the winner.
 
-**Pieces.** Each player has 15 ships, 10 agents, a personal board, 2 power track markers, and an objective marker. Each piece has the player's color. The ships, agents, power track markers, and objective marker that belong to a player are called **Loyal pieces**.
+**Pieces.** Each player has 15 ships, 10 agents, 5 cities, 5 starports, a personal board, 2 power track markers, and an objective marker. Each piece has the player's color. The ships, buildings, agents, power track markers, and objective marker that belong to a player are called **Loyal pieces**.
 
 **Rivals.** Other players are Rivals of a player. Pieces that belong to rivals are **rival pieces**.
 
@@ -73,7 +73,7 @@ Regent is a title.
 
 **Presence Law.** Regents cannot Command the Imperial Fleet unless they have presence in the system.
 
-**Movement Law.** Throughout a move (*including catapult move*), the number of moving Loyal ships cannot be fewer than the moving Imperial ships.
+**Movement Law.** Throughout a move (*including catapult move*), the number of moving Loyal ships cannot be lower than the moving Imperial ships.
 
 **Truce Law.** Regents cannot harm the Empire. Regents cannot harm or tax Rival regents in systems with Imperial ships.
 
@@ -85,9 +85,13 @@ Outlaw is a title.
 
 Flagship rider is an identity.
 
-**No building on map.** A Flagship rider cannot build buildings in building slots on map.
+**No building on map.** A Flagship rider cannot build buildings in building slots on the map.
 
-**Flagship Raid-dice limit.** Ignore the Building-less Raid-dice limit.
+**Build Upgrade/Armor.** A Flagship rider can build buildings as Upgrade or Armor on their Flagship board, if the Flagship is in a system that meets the condition shown on the building slot. An Armor cannot build build if the Upgrade below it is damaged.
+
+**Upgrade benefit.** If the Flagship has a building in its Upgrade slot, that Upgrade is in effect, it is said the Flagship piece has that Upgrade. (*Damaged Upgrade still gives benefit.*)
+
+**Flagship Raid-dice limit.** When a Flagship rider defends, attacker ignores the *Building-less Raid-dice limit*.
 
 ## Non-player Factions
 
@@ -103,7 +107,7 @@ Non-player Faction are not Players.
 
 1. The Empire controls any system that has any fresh Imperial ship, ignoring player control. The systems controlled by the Empire are called **Empire-controlled** systems.
 
-2. When an Imperial ship is in a catapult move, gates controlled by Rival Regents don't end catapult move.
+2. When an Imperial ship is in a catapult move, gates controlled by Regents cannot end catapult move.
 
 **The First Regent.** Up to one player is the **First Regent**.
 
@@ -191,6 +195,10 @@ The ambition display is a zone. It contains ambition markers and ambition boxes.
 
 **Ambition box.** An ambition box is a zone. Each ambition box has an ambition name and a number. The ambition boxes available by default are Tycoon (2), Tyrant (3), Warlord (4), Keeper (5), Empath (6). When an ambition box contains an ambition marker, its ambition is **declared**.
 
+### Hand
+
+Hands are hidden zones. Each player has a hand of action cards.
+
 ### Card Play Area
 
 The card play area is a zone. It contains the zero marker, the leading card zone, the following card zone, the action discard pile, and the resource limbo zone.
@@ -265,6 +273,10 @@ Resource slots are logical zones that contain tokens.
 
 **First Regent Tile (c).** The First Regent Tile is a special cardboard piece. It has limitless frozen resource slots. This collection of resource slots is also known as the **Imperial Trust**.
 
+#### Player board
+
+A Flagship board represents the internal state of a Flagship. It has two rows of building slots. Buildings on the lower row are **Upgrades**; buildings on the upper row are **Armor**.
+
 ### Pieces
 
 **Fresh / Damaged.** Some pieces has a **damaged** state. A piece that has a damaged state but is not damaged is **fresh**.
@@ -321,7 +333,7 @@ Agents are wooden pieces. (*Agents do not have a damaged state.*)
 
 #### Action Cards
 
-Action cards are the most important cards in Arcs and drive all the actions in game. Each Action card shows a suit, a number, a number of pips, and an ambition.
+Action cards are the most important cards in Arcs and drive all the actions in game. Each Action card shows a suit, a number, several pips, and an ambition.
 
 ##### Suit
 
@@ -360,9 +372,9 @@ A Lore card contains some rules.
 
 #### Guild Cards
 
-A Guild card has a resource icon, a raid cost, and some rules.
+A Guild card has a resource icon, a raid cost or a protected symbol, and some rules.
 
-**Protected. (c)** A guild card may be protected instead of having a raid cost. A protected guild card cannot be removed from its holder's play area except when they provoke outrage, or when a card refers to it explicitly. (*A card may refer to itself, e.g. Sycophants.*)
+**Protected. (c)** A guild card may be protected, indicated by the protected symbol. A protected guild card cannot be removed from its holder's play area except when they provoke outrage, or when a card refers to it explicitly. (*A card may refer to itself, e.g. Sycophants.*)
 
 #### Leader (b)
 
@@ -378,7 +390,7 @@ The dice area is a zone. It contains the dice supplies, dice pool, and the symbo
 
 **Dice pool.** The dice are collected into the dice pool to be rolled.
 
-**Symbol pool.** The symbols emitted by rolled dice form the symbol pool to be resolved.
+**Symbol pool.** The symbol pool is a logical zone, it contains symbols emitted by rolled dice form the symbol pool to be resolved.
 
 #### Battle dice
 
@@ -549,7 +561,7 @@ Action is an umbrella term for several kinds of effects. It includes the Standar
 
 #### Standard actions
 
-Standard action is an umbrella term for a several actions: Build, Repair, Move, Tax, Battle, Influence, and Secure. These actions appear on the action cards.
+Standard action is an umbrella term for Build, Repair, Move, Tax, Battle, Influence, and Secure. These actions appear on the action cards.
 
 ##### Build
 
@@ -558,6 +570,8 @@ Place a piece. If the system is blockaded, the piece is placed damaged. Otherwis
 **Build a building.** Players can build a building in an empty building slot in a system with presence.
 
 **Build a ship.** Players can activate a Loyal starport to build a ship at the starport.
+
+**Build a ship using Flagship.** Players can activate a Flagship to build a ship.
 
 ##### Repair
 
@@ -609,9 +623,13 @@ Activate target to gain a resource.
    3. For each hit symbol, hit a defending piece, ships first. For each building hit symbol, hit a defending building.
    4. If any attacking ship is not destroyed, acting player may spend key symbols to steal from defender.
 
-**Raid.** This is a short hand for "Battle and collect raid dices".
+**Raid.** **Raid** is a short hand for "Battle and collect raid dices".
 
-**Attacker and defender.** The acting player of the battle action is also called the attacker.
+**Attacker and defender.** The acting player of the battle action is also called the **attacker**.
+
+**Flagship collects battle dice.** For a Flagship, instead collects battle dice up to its number of fresh starports on its Flagship board.
+
+**Hit Flagship.** When a Flagship is defending, attacker deal hits to Upgrades and Armors like buildings. (*Hit must be dealt to non-Flagship ships first. Building hit can be dealt to Upgrade and Armor.*)
 
 **Raid building.** Players can raid if there is any defending buildings.
 
@@ -645,7 +663,7 @@ A player can spend a resource to optionally take its prelude action.
 
 * Material: Take a Build or Repair action.
 * Fuel: Take a Move action.
-* Weapon: Add Battle to touhe possible action you can take with card pips
+* Weapon: Add Battle to the possible action you can take with card pips
 * Relic: Take a Secure action.
 * Psionic: Take an action listed on the lead card.
 
@@ -664,6 +682,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 **Activate.** Transition a piece to activated state.
 
 **Be intercepted.** Hit attacking ships equal to the number of fresh defending ships.
+- **Flagship intercepts.** For a Flagship, if it doesn't have the "Defense Array" Upgrade, it instead deals no hit in intercept.
 
 **Capture.** Take a piece and place it in the captive box.
 
@@ -704,7 +723,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Hit.** Damage a fresh piece. Or destroy a damaged piece.
 
-- **Hit a Flagship.** When a Flagship is hit, instead hit a piece on its Flagship board. An Upgrade cannot be hit if it there is an Armor above it. (*If there is none, nothing happens.*)
+- **Hit a Flagship.** When a Flagship is hit, instead hit a piece on its Flagship board. An Upgrade cannot be hit if it there is an Armor above it. (*If the Flagship board is empty, nothing happens.*)
 
 **Lead.** Play a card face-up into the leading card zone to emit all the pips shown on the card.
 
@@ -717,17 +736,18 @@ A **new action** is a replacement modifier for a standard action, written in the
 **Play a card.** Transfer a card from hand into the card play area.
 
 **Place.** Transfer a number of pieces from their supply into a zone.
-- **Loyal by Default.** If a rule says to **place** pieces, it refers to fresh Loyal pieces by default.
+- **Loyal by Default.** Place fresh Loyal pieces by default.
 - **Do as many as possible.**
 
 **Pivot.** Play a card of a suit different than the leading suit face-up into the follow card zone to emit a pip of the played card.
 
-**Provoke Outrage.** Place an agent onto the outrage slot of the resource type on the player board. If there is no agent, use a placeholder instead. Discard all resources of the outrage type. Discard all Guild cards of the outrage type.
+**Provoke Outrage.** Place an agent onto the outrage slot of the resource type on the player board. If there is no agent in supply, use a placeholder instead. Discard all resources of the outrage type. Discard all Guild cards of the outrage type.
 
 **Rearrange.** Move tokens between resource slots and reception zone any number of time. Then discard all the tokens in the reception zone.
 
 **Remove.** Transfer a piece out of its current zone.
 - **Cannot remove Flagship.** A Flagship cannot be removed.
+- **Upgrade/Armor integrity.** An Upgrade cannot be removed if it has an Armor above it.
 
 **Replace.** Return a piece and place another piece in its place simultaneously. If the old piece was damaged, the new piece is placed damaged. The supply to place from must be non-empty, ignoring *Do as many as possible*.
 
@@ -741,8 +761,9 @@ A **new action** is a replacement modifier for a standard action, written in the
 - **Resolve part of a card.** Execute the imperatives written in that part of the card.
 
 **Resolve a Blight Crisis.** In a system, each fresh Blight deals 3 hits, and each damaged Blight deals 1 hit to ships. First hit Imperial ships, fresh ships first. If no Imperial ships remain, deals each remaining hit to Loyal ships of every player, fresh ships First.
+- **Blight hits Flagship.** Blight deals damage to non-Flagship ships first. When Blight hits a Flagship, it instead hits the rightmost Armor. If no Armor remains, it hits the leftmost Upgrade.
 
-**Return.** Remove a number o piece and move them back to their supply.
+**Return.** Remove a number of pieces and move them back to their supply.
 - **Do as many as possible.**
 
 **Revive the Empire.** If there are no Regents, flip your Outlaw title card to Regent and take the First Regent tile.
@@ -761,7 +782,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Steal.** Take a piece from another player's play area.
 
-**Surpass.** Play a card of the leading suit but higher in number than the leading card face-up  into the follow card zone to emit the pips shown on the card.
+**Surpass.** Play a card of the leading suit but higher in number than the leading card face-up into the follow card zone to emit the pips shown on the card.
 
 **Swap.** Give the prompted piece and take the prompted piece at the same time.
 
