@@ -571,7 +571,7 @@ Standard action is an umbrella term for Build, Repair, Move, Tax, Battle, Influe
 
 ##### Build
 
-Place a piece. If the system is blockaded for the acting player, the piece is placed damaged. Otherwise the piece is placed fresh.
+Place a piece. If the system is blockaded, the piece is placed damaged instead.
 
 **Build a building.** Players can build a building in target empty building slot in a system with presence.
 
@@ -579,7 +579,7 @@ Place a piece. If the system is blockaded for the acting player, the piece is pl
 
 **Build a ship using Flagship.** Players can activate a Loyal Flagship to build a ship.
 
-**Build Upgrade/Armor.** A Flagship rider can build buildings as Upgrade or Armor on their Flagship board, if the Flagship is in a system that meets the condition shown on the building slot. Players cannot build an Armor cannot if the Upgrade below it is damaged.
+**Build Upgrade/Armor.** A Flagship rider can build buildings as Upgrade or Armor on their Flagship board, if the Flagship is in a system that meets the condition shown on the building slot. Players cannot build an Armor cannot if the Upgrade below it is damaged. Build damaged if the Flagship is in a blockaded system.
 
 ##### Repair
 
