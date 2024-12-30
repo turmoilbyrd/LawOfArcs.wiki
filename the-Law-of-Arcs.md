@@ -528,7 +528,7 @@ Any player may take any negotiation actions targeting a Rival with their consent
 - **Promise Favor.** Give 1 Loyal agent from supply to a Rival as a favor.
 - **Cede Control.** Replace 1 Loyal piece on the map with 1 Rival piece of that type. A player cannot replace a Loyal building this way if there is a Loyal ship in its system. A player cannot replace their last city, last starport, or last ship on the map.
 - **Delegate Authority.** Replace 1 Loyal agent on a card in the Court with a Rival agent.
-- **Transfer Asset.** Give 1 captive, trophy, favor, or resource to a Rival. If it is their Loyal piece, return it to their supply. Forcing a player to give a resource with Return Favors costs Favors equal to its raid cost.
+- **Transfer Asset.** Give 1 captive, trophy, favor, or resource to a Rival. If it is their Loyal piece, return it to their supply. Forcing a player to give a resource with Return Favors costs Favors equal to its raid cost instead.
 - **Invite to Empire.** Players other than the First Regent cannot take this action. Make an Outlaw a Regent.
 
 **Multipart negotiations.** Players may agree among themselves to simultaneously take any number of Negotiation actions that can be resolved immediately.
