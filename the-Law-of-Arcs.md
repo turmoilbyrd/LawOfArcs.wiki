@@ -712,7 +712,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Declare Ambition.**
 1. Place the ambition marker with the biggest number in an ambition box. Players cannot declare ambition if there is no ambition marker available.
-2. Place the zero marker on the leading card.
+2. Place the zero marker on the leading card if there is one.
 
 **Defend.** (*This effect does nothing by default. But some card rule may modify this effect.*)
 
