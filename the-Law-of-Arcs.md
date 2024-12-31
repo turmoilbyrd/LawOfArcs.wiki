@@ -475,7 +475,7 @@ In campaign games, each A or B Fate has up to 2 Grand Ambitions in Act III. When
 
 ### Round
 
-1. Initiative player must either pass initiative or take a turn. If the player's hand is empty, they must pass initiative. Repeat step 1 for the next initiative player. If all players whose hand are non-empty pass initiative consecutively, all players discard all cards in their hand and enter the End of Chapter phase.
+1. Initiative player must either pass initiative or take a turn. If the player's hand is empty, they must pass initiative.
 2. Clockwise, each player who has a card in hand takes a turn.
 3. **Check Initiative.** If initiative was seized, it becomes unseized. Otherwise, initiative is given to the player who surpassed with the highest card. If nobody surpassed, the initiative player keeps the initiative.
 4. **Resolve Council or Event (c)**
@@ -752,7 +752,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Leave the Empire.** Outlaws cannot take this action. Become an Outlaw. If you are the First Regent, give the First Regent tile to the Regent with the most Power. Resources stay in the Imperial Trust. If there are no other Regents, return all resources from the Imperial Trust to the supply, lose 1 Power per resource returned, and place the First Regent tile in the supply.
 
-**Pass initiative.** Give the initiative marker to the next other player clockwise who has a card in hand. If none exists, keep the initaitve.
+**Pass initiative.** Give the initiative marker to the next other player clockwise who has a card in hand. If none exists, keep the initaitve. End the round. If all players whose hand are non-empty pass initiative consecutively, all players discard  their hand and enter the End of Chapter phase.
 
 **Petition the Council.** Flip the Imperial Council to its In Session side.
 
