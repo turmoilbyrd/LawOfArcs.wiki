@@ -53,17 +53,17 @@ Players can have identities. If a player has an identity, rules applying to that
 
 #### The First Regent (c)
 
-The First Regent is an identity.
+The First Regent is an identity. Up to one player can have the First Regent identity.
 
-**Imperial Trust.** The First Regent has the **First Regent Tile**.
+**Imperial Trust.** The First Regent has the First Regent Tile.
 
-**The First Regent takes trophies.** When the Empire defends in battle, if there is a First Regent, the First Regent takes non-Loyal attacking pieces that are destroyed as trophies.
+**The First Regent takes trophies.** When the Empire defends in battle, if there is a First Regent, the First Regent takes non-Loyal attacking pieces that are destroyed as trophies instead.
 
 **The First Regent controls.** If no player is taking a turn, the First Regent controls Empire-controlled systems.
 
 #### Regent (c)
 
-Regent is a title.
+Regent is a title. Players are either Regent or Outlaw.
 
 **Command the Imperial Fleet.** On their turn, a regent controls empire-controlled systems. A Regent can move and repair imperial ships, battle with imperial ships, and build at imperial ships. When a regent attacks in battle, they may choose Imperial ships in the battle system as attacking ships. When a regent battles another regent, the attacker may choose any imperial ships in the battle system as attacking ships, the rest adds to defending ships, ignoring Imperial Fleet protection.
 
@@ -77,7 +77,7 @@ Regent is a title.
 
 #### Outlaw (c)
 
-Outlaw is a title.
+Outlaw is a title. Players are either Regent or Outlaw.
 
 **No Safe Passage.** Empire-controlled gates end catapult move for Outlaws.
 
@@ -104,8 +104,6 @@ Non-player Faction are not Players.
 1. The Empire controls any system that has any fresh Imperial ship, ignoring player control. The systems controlled by the Empire are called **Empire-controlled** systems.
 
 2. When an Imperial ship is in a catapult move, gates controlled by Regents cannot end catapult move.
-
-**The First Regent.** Up to one player is the **First Regent**.
 
 ### The Blight (c)
 
@@ -265,11 +263,11 @@ A resource slot is a zones that contain up to 1 token.
 
 **Limitless.** Some card resource slots are limitless. They count as infinite number of resource slots that are all the same.
 
-**Frozen.** A resource slot can be frozen. This means the token they hold cannot be valid target of spend, discard, return action. (*They cannot be discarded even when provoking an outrage. They can still be stolen*)
+**Frozen.** A resource slot can be frozen. This means the token they hold cannot spent, discarded, or returned action, except when an effect explicitly refers to the card or the resource slots. (*They cannot be discarded even when provoking an outrage. They can still be stolen, taken, or scrapped. An example of explicit reference is [Policy of War](https://cards.ledergames.com/card/ARCS-AID03), which explicitly refers to the Imperial Trust.*)
 
 **Player board resource slots.** Each uncovered resource slots on the player board can hold 1 resource token. The raid cost is indicated by the key symbol(s) next to it.
 
-**First Regent Tile (c).** The First Regent Tile is a special cardboard piece. It has limitless frozen resource slots. This collection of resource slots is also known as the **Imperial Trust**.
+**First Regent Tile (c).** The First Regent Tile is a special cardboard piece. It has limitless frozen resource slots. These resource slots are the **Imperial Trust**.
 
 ### Pieces
 
@@ -528,7 +526,7 @@ Any player may take any negotiation actions targeting a Rival with their consent
 - **Cede Control.** Replace 1 Loyal piece on the map with 1 Rival piece of that type. A player cannot replace a Loyal building this way if there is a Loyal ship in its system. A player cannot replace their last city, last starport, or last ship on the map.
 - **Delegate Authority.** Replace 1 Loyal agent on a card in the Court with a Rival agent.
 - **Transfer Asset.** Give 1 captive, trophy, favor, or resource to a Rival. If it is their Loyal piece, return it to their supply. Forcing a player to give a resource with Return Favors costs Favors equal to its raid cost instead.
-- **Invite to Empire.** Players other than the First Regent cannot take this action. Make an Outlaw a Regent.
+- **Invite to Empire.** Only the First Regent can take this action. Make an Outlaw a Regent.
 
 **Multipart negotiations.** Players may agree among themselves to simultaneously take any number of Negotiation actions that can be resolved immediately.
 
@@ -749,7 +747,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Lead.** Play a card face-up into the leading card zone to emit all the pips shown on the card.
 
-**Leave the Empire.** Outlaws cannot take this action. Become an Outlaw. If you are the First Regent, give the First Regent tile to the Regent with the most Power. Resources stay in the Imperial Trust. If there are no other Regents, return all resources from the Imperial Trust to the supply, lose 1 Power per resource returned, and place the First Regent tile in the supply.
+**Leave the Empire.** Outlaws cannot take this action. Become an Outlaw. If you are the First Regent, make the Regent with the most Power the First Regent. Resources stay in the Imperial Trust. If there are no other Regents, return all resources from the Imperial Trust to the supply, losing 1 Power per resource returned, and place the First Regent tile in the supply.
 
 **Pass initiative.** Give the initiative marker to the next other player clockwise who has a card in hand. If none exists, keep the initaitve. End the round. If all players whose hand are non-empty pass initiative consecutively, all players discard  their hand and enter the End of Chapter phase.
 
