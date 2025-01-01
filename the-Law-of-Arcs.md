@@ -747,7 +747,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 - **Hit a Flagship. (c)** When a Flagship is hit, instead hit a piece on its Flagship board. An Upgrade cannot be hit if it there is an Armor above it. (*If the Flagship board is empty, nothing happens.*)
 
-**Intercept.** Take hits from defender.
+**Intercept.**
 - **Fresh ships intercept.** When a player is intercepted, they take 1 hit from each defending fresh ship.
 - **Flagship doesn't intercepts by default.** If a Flagship is defending, the attacker instead takes no hit from it.
 
