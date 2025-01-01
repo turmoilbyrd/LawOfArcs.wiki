@@ -181,7 +181,7 @@ In campaign game, cards can be added to the Common Law booklet, also known as th
 
 This is a special zone in the Common Law booklet. It contains a list of Edict cards, ordered by their Edict number in ascending order.
 
-**Multi-modal Policy.** If multiple Edict cards have the same Edict number, only one of them is in effect and may be resolved. When a player "changes policy", they choose one of them to be in effect.
+**Multi-modal Policies.** If multiple Edict cards have the same Edict number, they are called **Policies**. Only one policy is in effect and may be resolved.
 
 ### Ambition Display
 
@@ -694,6 +694,8 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Capture.** Take a piece and place it in the captive box.
 
+**Change policy (c).** Choose a different Policy Edict card to be in effect.
+
 **Choose as defender.** Choose a player or a non-player faction. They defend. A player cannot choose themselves as defender.
 
 **Copy.** Play a card face-down into the follow card zone to emit a pip of the leading card.
@@ -720,6 +722,8 @@ A **new action** is a replacement modifier for a standard action, written in the
 
     1. Provoke outrage for the planet type of the system where the city was destroyed.
     2. If they destroyed a rival city, ransack the court.
+
+**Enforce policy (c).** Resolve a Policy Edict card that is in effect.
 
 **Flip the Imperial Council to In Session.** If the Imperial Council card is on its Council Decided side, flip it to In Session side. If the card is placed in the card play area, return it to Court. 
 
