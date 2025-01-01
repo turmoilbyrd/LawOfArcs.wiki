@@ -189,9 +189,16 @@ The ambition display is a zone. It contains ambition markers and ambition boxes.
 
 **Ambition marker.** There are three ambition markers. Each of them has two sides. The blue side is the **lower side**; the orange side is the **higher side**. Each side shows two numbers. The big number on top is the **major power value**; the smaller number on the bottom is the **minor power value**. The major/minor power values on each markers and each faces are 9/5 and 5/3, 6/4 and 3/2, 4/2 and 2/0.
 
-**Ambition box.** An ambition box is a zone. Each ambition box has an ambition name and a number. These ambition boxes are available: Tycoon (2), Tyrant (3), Warlord (4), Keeper (5), Empath (6). When an ambition box contains an ambition marker, its ambition is **declared**.
+**Ambitions.** There are 5 ambitions. Their names, ambition numbers, and the algorithm to compute its **ambition values** are:
+  - Tycoon (2): counts Material & Fuel icons
+  - Tyrant (3): counts captives
+  - Warlord (4): counts trophies
+  - Keeper (5): counts Relic icons
+  - Empath (6): counts Psionic icons
 
-**Assign places for ambition.** For each declared ambition, count the number of logical objects or pieces required by the ambition for each player. Exclude players whose number is 0 and rank the rest. The player who has the highest number is assigned the 1st place for the ambition; the player who has the second highest number is assigned the 2nd place for the ambition. If there is a tie for the highest number, all players tied with that number are assigned the 2nd place for the ambition, and all other players are not assigned a place for the ambition. If there is a tie for the second highest number, all players tied with that number are not assigned a place for the ambition. The player who is assigned the 1st place for an ambition **wins the ambition**; players who are assigned the 1st or 2nd place for an ambition **qualify for the ambition**.
+**Ambition box.** An ambition box is a zone. Each ambition box shows an ambition and its ambition number. When an ambition box contains an ambition marker, its ambition is **declared**.
+
+**Assign places for ambition.** For each declared ambition, compute the ambition values according to its algorithm. Exclude players whose number is 0 and rank the rest. The player who has the highest ambition value is assigned the 1st place for the ambition; the player who has the second highest ambition value is assigned the 2nd place for the ambition. If there is a tie for the highest ambition value, all players tied for that ambition value are assigned the 2nd place for the ambition, and all other players are not assigned a place for the ambition. If there is a tie for the second highest ambition value, all players tied with that ambition value are not assigned a place for the ambition. The player who is assigned the 1st place for an ambition **wins the ambition**; players who are assigned the 1st or 2nd place for an ambition **qualify for the ambition**.
 
 ### Hand
 
@@ -351,13 +358,7 @@ Each suit correspond to a different set of actions that can be taken by spending
 
 ##### Number and ambition
 
-The number of the cards correspond to which ambition the initiative player can declare.
-
-- 2: Tycoon
-- 3: Tyrant
-- 4: Warlord
-- 5: Keeper
-- 6: Empath
+The initiative player can lead an action card and declare the ambition shown on the action card.
 
 **The 1s. (4p)** The 1s of the four suits don't show an ambition. The initiative player cannot play a 1 to declare an ambition.
 
