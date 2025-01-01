@@ -121,8 +121,6 @@ Non-player Faction are not Players.
 
 **Defender.** The Free States can be chosen as defender.
 
-**Free-riding.** Players can activate controlled Free buildings, use a controlled Free starport to declare catapult move, and repair controlled Free buildings.
-
 **Raiding.** Players can raid the Free State. When they do, if the battle system is a planet, they may spend exactly 1 key symbol per battle to gain 1 resource of the planet resource type. This is a steal action.
 
 ### The Merchant (2p)
@@ -273,12 +271,6 @@ A resource slot is a zones that contain up to 1 token.
 
 **First Regent Tile (c).** The First Regent Tile is a special cardboard piece. It has limitless frozen resource slots. This collection of resource slots is also known as the **Imperial Trust**.
 
-#### Player board
-
-A Flagship board represents the internal state of a Flagship. It has two rows of building slots. Buildings on the lower row are **Upgrades**; buildings on the upper row are **Armor**.
-
-**Upgrade benefit.** If the Flagship board has a building in an Upgrade slot, that Upgrade rule shown on the [Flagship Upgrades ability card](https://cards.ledergames.com/card/ARCS-AID10A) is in effect. It is said the Flagship piece has that Upgrade. (*Damaged Upgrade still gives benefit.*)
-
 ### Pieces
 
 **Fresh / Damaged.** Some pieces has a **damaged** state. A piece that has a damaged state but is not damaged is **fresh**.
@@ -325,11 +317,16 @@ Ships are wooden pieces.
 
 **Damaged.** Ships can be damaged or fresh.
 
-#### Flagship
+#### Flagship & Flagship board
 
-A Flagship is a ship. It is combined with a **Flagship board**.
+A Flagship is a ship. It is combined with a **Flagship board**. The Flagship board represents the internal state of a Flagship. It has two rows of building slots. Buildings on the lower row are **Upgrades**; buildings on the upper row are **Armor**. Upgrades and Armor are **Flagship buildings**.
+
+**Flagship buildings.** The buildings on the Flagship board are in the system of the Flagship. But they are not on the map. When the Flagship is defending, the Flagship buildings are also defending.
 
 **Always Fresh.** A Flagship is always fresh.
+
+**Upgrade benefit.** If the Flagship board has a building in an Upgrade slot, that Upgrade rule shown on the [Flagship Upgrades ability card](https://cards.ledergames.com/card/ARCS-AID10A) is in effect. It is said the Flagship piece has that Upgrade. (*Damaged Upgrade still gives benefit.*)
+
 
 #### Agents
 
@@ -581,13 +578,15 @@ Place a piece. If the system is blockaded, the piece is placed damaged instead.
 
 **Build a ship using Flagship.** Players can activate a Loyal Flagship to build a ship.
 
-**Build Upgrade/Armor.** A Flagship rider can build buildings as Upgrade or Armor on their Flagship board, if the Flagship is in a system that meets the condition shown on the building slot. Players cannot build an Armor cannot if the Upgrade below it is damaged. Build damaged if the Flagship is in a blockaded system.
+**Build Upgrade/Armor.** Players can build buildings as Upgrade or Armor on their Flagship board, if the Flagship is in a system that meets the condition shown on the building slot. Players cannot build an Armor cannot if the Upgrade below it is damaged.
 
 ##### Repair
 
 Transition target piece to the fresh state.
 
 **Repair Loyal pieces.** Players can repair Loyal pieces.
+
+**Free-riding. (c)** Players can repair controlled Free buildings.
 
 **Repair a Flagship.** When a Flagship is repaired, instead repair 1 Upgrade or Armor.
 
@@ -602,8 +601,6 @@ Transition target piece to the fresh state.
 
 **Move to adjacent system.** Players can move pieces into an adjacent system.
 
-**Loyal starports enables catapult move.** Players can use Loyal starports to declare catapult move.
-
 **Cannot catapult move.** Some pieces cannot catapult move. They cannot be chosen as moving pieces if you declared catapult move in step 2. (*Even if the catapult move ends at an adjacent system.*)
 
 **Planet stops catapult move.** Planets end catapult move.
@@ -615,8 +612,6 @@ Transition target piece to the fresh state.
 Activate target to gain a resource.
 
 **Taxing on a planet.** If the target is on a planet, gain a resource of the planet resource type.
-
-**Tax Loyal cities.** Players can tax Loyal cities.
 
 **Tax occupied rival cities.** Players can tax rival cities under their control. When a player taxes a rival city, capture a rival agent from supply.
 
@@ -645,7 +640,7 @@ When a player takes the battle action, they are the **attacker**.
 
 **Defending Flagship takes hits.** When a Flagship is defending, attacker deals hits to the it like buildings. (*Hit must be dealt to non-Flagship ships first. Building hit can be dealt to the Flagship.*)
 
-**Raid building.** Players can raid if there is any defending buildings.
+**Raid building.** Players can raid if there are defending buildings.
 
 **Building-less Raid-dice limit.** If the defender has no building on the map, the attacker can collect raid dice.
 
@@ -695,8 +690,9 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Activate.** Transition target piece to activated state.
 
-**Be intercepted.** Hit attacking ships equal to the number of fresh defending ships.
-- **Flagship intercepts.** For a Flagship, if it doesn't have the "Defense Array" Upgrade, it instead deals no hit in intercept.
+- **Activate Loyal buildings.** Players can activate Loyal buildings.
+- **Free-riding.** Players can activate controlled Free buildings.
+- **Cannot activate Flagship building.** Players cannot activate Flagship buildings.
 
 **Capture.** Take a piece and place it in the captive box.
 
@@ -747,6 +743,9 @@ A **new action** is a replacement modifier for a standard action, written in the
 **Hit.** Damage target fresh piece, or destroy target damaged piece.
 
 - **Hit a Flagship.** When a Flagship is hit, instead hit a piece on its Flagship board. An Upgrade cannot be hit if it there is an Armor above it. (*If the Flagship board is empty, nothing happens.*)
+
+**Intercept.** Force the attacker to hit attacking ships equal to the number of fresh defending ships.
+- **Flagship doesn't intercepts by default.** When you intercept, for a Flagship instead deals no hit.
 
 **Lead.** Play a card face-up into the leading card zone to emit all the pips shown on the card.
 
@@ -813,6 +812,11 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 - **Take a resource.** Put a resource into the reception zone. Rearrange.
 - **Take as trophy.** Take a piece and put it in the trophy box.
+
+**Use to declare catapult move.**
+
+- **Loyal starports enables catapult move.** Players can use Loyal starports to declare catapult move.
+- **Free-riding (c).** Players can use a controlled Free starport to declare catapult move
 
 ## Glossary
 
