@@ -261,7 +261,7 @@ A resource slot is a zones that contain up to 1 token.
 
 **Collection condition.** Some resource slots have a **collection condition**, which limits when and what kind of tokens can be put into the resource slot.
 
-**Card resource slot.** Some card use the term "holds resources". These cards contain resource slots.
+**Card resource slot.** Some card use the term "holds resources". These cards contain resource slots. If a card or piece that contain resource slots are taken by a player, the content of the resource slots stay on the piece or card. If a card or piece that contain resource slots is buried, discarded, or scrapped, the content of the resource slots return to the supply.
 
 **Limitless.** Some card resource slots are limitless. They count as infinite number of resource slots that are all the same.
 
@@ -528,7 +528,7 @@ Any player may take any negotiation actions targeting a Rival with their consent
 - **Cede Control.** Replace 1 Loyal piece on the map with 1 Rival piece of that type. A player cannot replace a Loyal building this way if there is a Loyal ship in its system. A player cannot replace their last city, last starport, or last ship on the map.
 - **Delegate Authority.** Replace 1 Loyal agent on a card in the Court with a Rival agent.
 - **Transfer Asset.** Give 1 captive, trophy, favor, or resource to a Rival. If it is their Loyal piece, return it to their supply. Forcing a player to give a resource with Return Favors costs Favors equal to its raid cost instead.
-- **Invite to Empire.** Only the First Regent can take this action. Make an Outlaw a Regent.
+- **Invite to Empire.** Only the First Regent can take this action. Target Outlaw becomes a Regent.
 
 **Multipart negotiations.** Players may agree among themselves to simultaneously take any number of Negotiation actions that can be resolved immediately.
 
@@ -753,7 +753,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Lead.** Play a card face-up into the leading card zone to emit all the pips shown on the card.
 
-**Leave the Empire. (c)** Outlaws cannot take this action. Become an Outlaw. If you are the First Regent, make the Regent with the most Power the First Regent. Resources stay in the Imperial Trust. If there are no other Regents, return all resources from the Imperial Trust to the supply, losing 1 Power per resource returned, and place the First Regent tile in the supply.
+**Leave the Empire. (c)** Outlaws cannot take this action. Become an Outlaw. If you are the First Regent, target Regent with the most Power becomes the First Regent. (*Resources stay in the Imperial Trust.*) If there are no other Regents, return all resources from the Imperial Trust to the supply, losing 1 Power per resource returned, and place the First Regent tile in the supply.
 
 **Pass initiative.** Give the initiative marker to the next other player clockwise who has a card in hand. If none exists, keep the initiative. End the round. If all players whose hand are non-empty pass initiative consecutively, all players discard  their hand and enter the End of Chapter phase.
 
