@@ -6,6 +6,8 @@
 
 **Clarifications**. Clarifications are text written in italics and parentheses (*like this*) that clarifies a rule, but are not part of the rule. (*This document will be functionally the same if all clarifications are removed.*)
 
+**You.** When a rule uses the word "you", 
+
 **Classes of rules.**
 
 1. **Definition.** This rule defines a term.
@@ -15,7 +17,7 @@
    1. **Modifier.** A modifier is a trigger whose condition checks for an effect.
    2. **Non-recursive.** A modifier doesn't apply recursively to an effect caused by the modifier itself (*e.g. Sprinter Drive*).
    3. **No self-triggering.** If a card contains a modifier for secure, the action that secures the card does not trigger this modifier.
-   2. **Replacement modifier.** Some modifiers have the structure "When A, instead B". If it applies, the new effect B replaces the original effect A that triggered the modifier. The parent effect of A is still the parent effect of B. Other modifiers that check for effect A no longer apply. Instead, modifiers that check for effect B apply.
+   4. **Replacement modifier.** Some modifiers have the structure "When A, instead B". If it applies, the new effect B replaces the original effect A that triggered the modifier. The parent effect of A is still the parent effect of B. Other modifiers that check for effect A no longer apply. Instead, modifiers that check for effect B apply.
 
 **Combining rules.** If two rules that are in effect contradict, one must supersede the other. If a rule is superseded, it is no longer in effect. A rule written on a card supersedes a rule written in this document, and a rule that uses the term "instead" supersedes a rule that does not, but a rule that uses the term "cannot" is absolute. An absolute rule supersedes other rules, unless another rule uses the term "ignore" and refer to its title.
 
@@ -53,9 +55,7 @@ Players can have identities. If a player has an identity, rules applying to that
 
 #### The First Regent (c)
 
-The First Regent is an identity. Up to one player can have the First Regent identity.
-
-**Imperial Trust.** The First Regent has the First Regent Tile.
+The First Regent is an identity. Up to one player can have the First Regent identity. When a player **becomes the First Regent**, they take the First Regent Tile.
 
 **The First Regent takes trophies.** When the Empire defends in battle, if there is a First Regent, the First Regent takes non-Loyal attacking pieces that are destroyed as trophies instead.
 
@@ -63,7 +63,7 @@ The First Regent is an identity. Up to one player can have the First Regent iden
 
 #### Regent (c)
 
-Regent is a title. Players are either Regent or Outlaw.
+Regent is a title. When a player **becomes a Regent**, they flip the Regent/Outlaw title card to the Regent side.
 
 **Command the Imperial Fleet.** On their turn, a regent controls empire-controlled systems. A Regent can move and repair imperial ships, battle with imperial ships, and build at imperial ships. When a regent attacks in battle, they may choose Imperial ships in the battle system as attacking ships. When a regent battles another regent, the attacker may choose any imperial ships in the battle system as attacking ships, the rest adds to defending ships, ignoring Imperial Fleet protection.
 
@@ -77,7 +77,7 @@ Regent is a title. Players are either Regent or Outlaw.
 
 #### Outlaw (c)
 
-Outlaw is a title. Players are either Regent or Outlaw.
+Outlaw is a title. When a player **becomes an Outlaw**, they flip the Regent/Outlaw title card to the Outlaw side.
 
 **No Safe Passage.** Empire-controlled gates end catapult move for Outlaws.
 
@@ -245,7 +245,9 @@ A play area is a zone. Each player has a play area. A play area contains the pla
 
 **Trophy box.** Pieces in the trophy box are **trophies**.
 
-**Outrages.** This zone contains agents or placeholder that mark the outrage of a player.
+#### Outrage slots
+
+This zone contains agents or placeholder that mark the outrages of a player, one per resource type. If there is an agent or placeholder in a slot for a resource type, the player is said to have outrage of that type. Resources of that type are said to be **outraged** for that player.
 
 #### Reception zone
 
@@ -338,7 +340,7 @@ Action cards are the most important cards in Arcs and drive all the actions in g
 
 ##### Suit
 
-Each suit correspond to different actions that can be taken by spending its pips.
+Each suit correspond to a different set of actions that can be taken by spending its pips.
 
 - Construction: Build, Repair
 - Mobilization: Move, Influence
@@ -484,7 +486,7 @@ While a player takes a turn, they are the **acting player** of the turn.
 2. Initiative player may declare the ambition on their leading card. Other players may play a card to seize initiative. (*Some card allows a player to do both. In this case, they may do it in either order.*)
 3. **Prelude.** Acting player can takes any prelude actions of resources and cards.
   - **End of prelude.** Return resources in resource limbo zone to supplies.
-4. **Card actions.** Acting player can spend any pips emitted from the card to take standard actions or New Actions. These actions are child actions of the action in step 1.
+4. **Card actions.** Acting player can spend any pips emitted from the card to optionally take standard actions or New Actions. These actions are child actions of the action in step 1.
 
 ### Resolve Council or Event (c)
 
@@ -513,7 +515,7 @@ A Summit phase consists of the Call to Order phase and Negotiations phase.
 
 The Speaker may take Call to Order actions, in any order.
 
-- **Return favor.** Return favors of a players to force them to take a negotiation action you choose, targeting you, in the way you choose. By default, each negotiation action costs 1 favor.
+- **Return favors.**
 - **Petition the Council.**
 - **Leave the Empire.**
 - **Revive the Empire.**
@@ -556,11 +558,15 @@ Resolve the following effects. These effects have no acting player.
 
 An effect is a change of game state. An effect may be executed by a player. The player who executes the effect is the **acting player.**
 
-**Nesting effects.** If an effect causes another effect, it **contains** the other effect. If effect A contains effect B, B is a **child effect** of A, A is the **parent effect** of B
+**Nesting effects.** If the definition of an effect uses another effect, it **contains** the other effect. If effect A contains effect B, B is a **child effect** of A, A is the **parent effect** of B.
+
+**Target.** Some effect mentions any number of targets. A target is a piece or logical object as described by the effect itself. An effect cannot be executed if a target does not exist.
+
+**All must be allowed.** If an effect is not optional and cannot be executed, its parent effect cannot be executed.
 
 ### Actions
 
-Action is an umbrella term for several kinds of effects. It includes the Standard actions, Prelude actions, and New actions. Actions always have an acting player. A player who executes an action is also said to be taking an action.
+Action is an umbrella term for Standard actions, Prelude actions, and New actions. Actions are effects. Actions always have an acting player. A player who executes an action is also said to be **taking an action**.
 
 #### Standard actions
 
@@ -591,7 +597,7 @@ Transition target piece to the fresh state.
 ##### Move
 
 1. **Choose starting system.** Choose a system to move from.
-2. **Use to Declare Catapult move.** Use a target in the starting system to declare catapult move.
+2. Acting player may use a target in the starting system to declare catapult move.
 3. **Take a move.** Choose a subset of pieces in the starting system as moving pieces. Choose a destination system. Transfer the moving pieces from the starting system to the destination system.
 4. If Catapult move was declared in step 3, check if the destination system or something in the destination system ends catapult move. If not, the player may return to step 3.
 
@@ -599,7 +605,7 @@ Transition target piece to the fresh state.
 
 **Move to adjacent system.** Players can move pieces into an adjacent system.
 
-**Cannot catapult move.** Some pieces cannot catapult move. They cannot be chosen as moving pieces if you declared catapult move in step 2. (*Even if the catapult move ends at an adjacent system.*)
+**Cannot catapult move.** Some pieces cannot catapult move. They cannot be chosen as moving pieces if catapult move was declared in step 2. (*Even if the catapult move ends at an adjacent system.*)
 
 **Planet stops catapult move.** Planets end catapult move.
 
@@ -666,17 +672,17 @@ A **prelude action** is written in the shorthand "Prelude: effects". The effect 
 
 Players can spend a resource to optionally take its prelude action.
 
-* Material: Take a Build or Repair action.
-* Fuel: Take a Move action.
-* Weapon: Add Battle to the possible action you can take with card pips
-* Relic: Take a Secure action.
+* Material: Build or Repair.
+* Fuel: Move.
+* Weapon: Add Battle to the possible action that can be taken with card pips
+* Relic: Secure.
 * Psionic: Take an action listed on the lead card.
 
 **Card prelude cooldown.** Players cannot use Prelude actions on cards secured in the same Prelude.
 
-**Resource limbo.** A resource spent this way are put in the resource limbo zone instead. (*At end of prelude, they return to supply.*)
+**Resource limbo.** A resource spent in prelude is put in the resource limbo zone instead. (*At end of prelude, they return to supply.*)
 
-**Outraged resource.** A player cannot spend a resource to take its prelude action if it is outraged.
+**Outraged resource.** A player cannot spend an outraged resource to take its prelude action.
 
 #### New actions
 
@@ -694,7 +700,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Change policy (c).** Choose a different Policy Edict card to be in effect.
 
-**Choose as defender.** Choose a player or a non-player faction. They defend. A player cannot choose themselves as defender.
+**Choose as defender.** Choose target player or non-player faction. They defend. A player cannot choose themselves as defender.
 
 **Copy.** Play a card face-down into the follow card zone to emit a pip of the leading card.
 
@@ -702,7 +708,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Deal hits.** Assign hits to pieces sequentially, hitting the pieces.
 
-- **Deal hits to tough pieces.** Players must deal 2 hits to a tough piece to hit it.
+- **Deal hits to tough pieces.** You must deal 2 hits to a tough piece to hit it.
 
 **Declare Ambition.**
 1. Place the ambition marker with the biggest number in an ambition box. Players cannot declare ambition if there is no ambition marker available.
@@ -723,7 +729,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 **Flip the Imperial Council to In Session. (c)** If the Imperial Council card is on its Council Decided side, flip it to In Session side. If the card is placed in the card play area, return it to Court. 
 
 **Gain**.
-  - **Gain a resource.** Take a resource from its supply
+  - **Gain a resource.** Place a resource in the reception zone. Rearrange.
   - **Gain a card.** Take a card from its deck.
 
 **Give.** Transfer a piece into another player's play area.
@@ -732,7 +738,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Harm.** Harm is an umbrella term for
 
-* choose target player as defender
+* choose a player as defender
 * hit a piece except by dealing a self-hit, destroy a piece, damage a piece
 
 - **Implicit association.** When a Loyal piece of a player is harmed, they are also harmed. 
@@ -741,8 +747,9 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 - **Hit a Flagship. (c)** When a Flagship is hit, instead hit a piece on its Flagship board. An Upgrade cannot be hit if it there is an Armor above it. (*If the Flagship board is empty, nothing happens.*)
 
-**Intercept.** Force the attacker to hit attacking ships equal to the number of fresh defending ships.
-- **Flagship doesn't intercepts by default.** When you intercept, for a Flagship instead deals no hit.
+**Intercept.** Take hits from defender.
+- **Fresh ships intercept.** When a player is intercepted, they take 1 hit from each defending fresh ship.
+- **Flagship doesn't intercepts by default.** If a Flagship is defending, the attacker instead takes no hit from it.
 
 **Lead.** Play a card face-up into the leading card zone to emit all the pips shown on the card.
 
@@ -786,7 +793,9 @@ A **new action** is a replacement modifier for a standard action, written in the
 **Return.** Remove a number of pieces and move them back to their supply.
 - **Do as many as possible.**
 
-**Revive the Empire.** If there are no Regents, flip your Outlaw title card to Regent and take the First Regent tile.
+**Return favors.** Return favors of a players to force them to take a negotiation action you choose, targeting you, in the way you choose. By default, each negotiation action costs 1 favor.
+
+**Revive the Empire.** You can take this action only if there are no Regents. Become a Regent and take the First Regent tile.
 
 **Roll dice.** Roll all dice simultaneously
 
@@ -808,8 +817,10 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Take.** Transfer a piece into the acting player's play area.
 
-- **Take a resource.** Put a resource into the reception zone. Rearrange.
+- **Take a resource.** Put a resource into reception zone. Rearrange.
 - **Take as trophy.** Take a piece and put it in the trophy box.
+
+**Take hits.** Force to deal hits to ships as self-hit.
 
 **Use to declare catapult move.**
 
