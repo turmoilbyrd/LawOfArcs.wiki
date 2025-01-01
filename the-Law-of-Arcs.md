@@ -732,7 +732,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 **Harm.** Harm is an umbrella term for
 
 * choose a player as defender
-* hit a piece except by dealing self-hits, destroy a piece, damage a piece
+* hit a piece (except by dealing self-hits), damage a piece, destroy a piece
 
 - **Implicit association.** When a Loyal piece of a player is harmed, they are also harmed. 
 
