@@ -272,13 +272,13 @@ A resource slot is a zones that contain up to 1 token.
 
 **Card resource slot.** Some card use the term "holds resources". These cards contain resource slots. If a card or piece that contain resource slots are taken by a player, the content of the resource slots stay on the piece or card. If a card or piece that contain resource slots is buried, discarded, or scrapped, the content of the resource slots return to the supply.
 
-**Limitless.** Some card resource slots are limitless. They count as infinite number of resource slots that are all the same.
+**Unlimited.** Some card resource slots are **unlimited**. They count as infinite number of resource slots that are all the same.
 
-**Frozen.** A resource slot can be frozen. This means the token they hold cannot spent, discarded, or returned action, except when an effect explicitly refers to the card or the resource slots. (*They cannot be discarded even when provoking an outrage. They can still be stolen, taken, or scrapped. An example of explicit reference is [Policy of War](https://cards.ledergames.com/card/ARCS-AID03), which explicitly refers to the Imperial Trust.*)
+**Frozen.** A resource slot can be **frozen**, which means the token it holds cannot spent, discarded, or returned, except when an effect explicitly refers to the resource slots or the card containing the resource slots. (*They cannot be discarded even when provoking outrage. They can still be stolen, taken, or scrapped. An example of explicit reference is [Policy of War](https://cards.ledergames.com/card/ARCS-AID03), which explicitly refers to the Imperial Trust.*)
 
-**Player board resource slots.** Each uncovered resource slots on the player board can hold 1 resource token. The raid cost is indicated by the key symbol(s) next to it.
+**Player board resource slots.** Each uncovered resource slots on the player board can hold 1 resource token. The raid cost is indicated by the key symbol(s) above it.
 
-**First Regent Tile (c).** The First Regent Tile is a special cardboard piece. It has limitless frozen resource slots. These resource slots are the **Imperial Trust**.
+**First Regent Tile (c).** The First Regent Tile is a cardboard piece. It contains an unlimited frozen resource slot called the **Imperial Trust**.
 
 ### Pieces
 
