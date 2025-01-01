@@ -191,6 +191,8 @@ The ambition display is a zone. It contains ambition markers and ambition boxes.
 
 **Ambition box.** An ambition box is a zone. Each ambition box has an ambition name and a number. These ambition boxes are available: Tycoon (2), Tyrant (3), Warlord (4), Keeper (5), Empath (6). When an ambition box contains an ambition marker, its ambition is **declared**.
 
+**Assign place for ambition.** For each declared ambition, count the number of logical objects or pieces required by the ambition for each player. Exclude players whose number is 0 and rank the rest. The player who has the highest number is assigned the 1st place for the ambition; the player who has the second highest number is assigned the 2nd place for the ambition. If there is a tie for the highest number, all players tied with that number are assigned the 2nd place for the ambition, and all other players are not assigned a place for the ambition. If there is a tie for the second highest number, all players tied with that number are not assigned a place for the ambition. The player who is assigned the 1st place for an ambition **wins the ambition**; players who are assigned the 1st or 2nd place for an ambition **qualify for the ambition**.
+
 ### Hand
 
 Hands are hidden zones. Each player has a hand of action cards.
@@ -235,11 +237,11 @@ A play area is a zone. Each player has a play area. A play area contains the pla
 
 #### Player board
 
-**City track and resource slots.** Players place the leftmost city on the city track, and return to the rightmost city slot on the city track. When a city is placed from the city track, it uncovers resource slots or city bonus. A player has all the uncovered resource slots.
+**City track and resource slots.** Players place the leftmost city on the city track, and return to the rightmost city slot on the city track. When a city is placed from the city track, it uncovers resource slots or city bonus. A player board contains the uncovered resource slots.
 
 **Covering resource slot.** When a returning city covers a resource slot, the player rearranges. (*Even if the covered resource slot was empty.*)
 
-**City bonus.** Uncovered when the 4th and 5th cities are placed. When the player wins an ambition (*is assigned the 1st place in*), they gain all the uncovered city bonus power.
+**City bonus.** Uncovered when the 4th and 5th cities are placed.
 
 **Captive box.** Pieces in the captive box are **captives**.
 
@@ -455,16 +457,7 @@ A chapter is the basic unit of Arcs game. A chapter consists of a number of roun
 
 #### Score Ambitions
 
-For each declared ambition,
-
-1. Count the number of objects required by the ambition of each player
-  - Tycoon: Material & Fuel icons
-  - Tyrant: captives
-  - Warlord: trophies
-  - Keeper: Relic icons
-  - Empath: Psionic icons
-2. Exclude players who have zero. Rank the other players. If there is a tie for 1st place, assign 2nd place to each of them. If there is a tie for 2nd place, assign no place to each of them.
-3. Sum up the ambition markers in the ambition box. The player who is assigned 1st place gain the total major power scores. The players who are assigned 2nd place gain the total minor power scores.
+For each declared ambition, sum up the ambition markers in the ambition box. The player who is assigned 1st place for the ambition gain the total major power scores. The players who are assigned 2nd place for the ambition gain the total minor power scores.
 
 #### Scoring Grand Ambitions (c)
 
@@ -588,7 +581,7 @@ Place a piece. If the system is blockaded, the piece is placed damaged instead.
 
 Transition target piece to the fresh state.
 
-**Repair Loyal pieces.** Players can repair Loyal pieces.
+**Repair Loyal pieces.** Players can repair Loyal pieces.n
 
 **Free-riding. (c)** Players can repair controlled Free buildings.
 
