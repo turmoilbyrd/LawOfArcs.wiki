@@ -718,7 +718,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 - **Take Non-Loyal piece as trophies.** When a player destroys a non-Loyal piece, they take the piece as trophy instead, ignoring Destroyed pieces return.
 
-- **Destroy a city.** When a city is destroyed, the acting player executes the following
+- **Destroy a city.** When a city on the map is destroyed, the acting player executes the following
 
     1. Provoke outrage for the planet type of the system where the city was destroyed.
     2. If they destroyed a rival city, ransack the court.
@@ -726,8 +726,8 @@ A **new action** is a replacement modifier for a standard action, written in the
 **Flip the Imperial Council to In Session.** If the Imperial Council card is on its Council Decided side, flip it to In Session side. If the card is placed in the card play area, return it to Court. 
 
 **Gain**.
-- **Gain a resource.** Take a resource from its supply
-- **Gain a card.** Take a card from its deck.
+  - **Gain a resource.** Take a resource from its supply
+  - **Gain a card.** Take a card from its deck.
 
 **Give.** Transfer a piece into another player's play area.
 
