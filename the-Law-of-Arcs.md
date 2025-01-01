@@ -355,9 +355,9 @@ The number of the cards correspond to which ambition the initiative player can d
 - 5: Keeper
 - 6: Empath
 
-**The 1s.** (4p) The 1s of the four suits don't show an ambition. The initiative player cannot play a 1 to declare an ambition.
+**The 1s. (4p)** The 1s of the four suits don't show an ambition. The initiative player cannot play a 1 to declare an ambition.
 
-**The 7s.** (4p) The 7s of the four suits show a question mark for ambition, this means any one ambition.
+**The 7s. (4p)** The 7s of the four suits show a question mark for ambition, this means any one ambition.
 
 ##### Event cards (c)
 
@@ -658,8 +658,6 @@ Place an agent on target base card in the Court.
 
 **Secure by majority.** Players can secure a card if they have more (and non-zero) Loyal agents on that card than any other players.
 
-**Ransack the court.** When a player ransacks the court, they secure a card has at least one of the defender's agents, taking all rival agents on the card as trophies instead.
-
 #### Prelude actions
 
 A **prelude action** is written in the shorthand "Prelude: effects". The effect can be taken during the prelude phase.
@@ -715,17 +713,14 @@ A **new action** is a replacement modifier for a standard action, written in the
 **Destroy.** Remove a piece from the map.
 
 - **Destroyed pieces return.** When a piece is destroyed, it returns to supply.
-
-- **Take Non-Loyal piece as trophies.** When a player destroys a non-Loyal piece, they take the piece as trophy instead, ignoring Destroyed pieces return.
-
-- **Destroy a city.** When a city on the map is destroyed, the acting player executes the following
-
+- **Take Non-Loyal piece as trophies.** When a player destroys a non-Loyal piece, they take the piece as trophy instead.
+- **Destroy a city.** When a city on the map is destroyed, the acting player must
     1. Provoke outrage for the planet type of the system where the city was destroyed.
-    2. If they destroyed a rival city, ransack the court.
+    2. If they destroyed a rival city, ransack the court against the rival.
 
 **Enforce policy (c).** Resolve a Policy Edict card that is in effect.
 
-**Flip the Imperial Council to In Session.** If the Imperial Council card is on its Council Decided side, flip it to In Session side. If the card is placed in the card play area, return it to Court. 
+**Flip the Imperial Council to In Session. (c)** If the Imperial Council card is on its Council Decided side, flip it to In Session side. If the card is placed in the card play area, return it to Court. 
 
 **Gain**.
   - **Gain a resource.** Take a resource from its supply
@@ -744,18 +739,18 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Hit.** Damage target fresh piece, or destroy target damaged piece.
 
-- **Hit a Flagship.** When a Flagship is hit, instead hit a piece on its Flagship board. An Upgrade cannot be hit if it there is an Armor above it. (*If the Flagship board is empty, nothing happens.*)
+- **Hit a Flagship. (c)** When a Flagship is hit, instead hit a piece on its Flagship board. An Upgrade cannot be hit if it there is an Armor above it. (*If the Flagship board is empty, nothing happens.*)
 
 **Intercept.** Force the attacker to hit attacking ships equal to the number of fresh defending ships.
 - **Flagship doesn't intercepts by default.** When you intercept, for a Flagship instead deals no hit.
 
 **Lead.** Play a card face-up into the leading card zone to emit all the pips shown on the card.
 
-**Leave the Empire.** Outlaws cannot take this action. Become an Outlaw. If you are the First Regent, make the Regent with the most Power the First Regent. Resources stay in the Imperial Trust. If there are no other Regents, return all resources from the Imperial Trust to the supply, losing 1 Power per resource returned, and place the First Regent tile in the supply.
+**Leave the Empire. (c)** Outlaws cannot take this action. Become an Outlaw. If you are the First Regent, make the Regent with the most Power the First Regent. Resources stay in the Imperial Trust. If there are no other Regents, return all resources from the Imperial Trust to the supply, losing 1 Power per resource returned, and place the First Regent tile in the supply.
 
-**Pass initiative.** Give the initiative marker to the next other player clockwise who has a card in hand. If none exists, keep the initaitve. End the round. If all players whose hand are non-empty pass initiative consecutively, all players discard  their hand and enter the End of Chapter phase.
+**Pass initiative.** Give the initiative marker to the next other player clockwise who has a card in hand. If none exists, keep the initiative. End the round. If all players whose hand are non-empty pass initiative consecutively, all players discard  their hand and enter the End of Chapter phase.
 
-**Petition the Council.** Flip the Imperial Council to its In Session side.
+**Petition the Council. (c)** Flip the Imperial Council to in Session.
 
 **Play a card.** Transfer a card from hand into the card play area.
 
@@ -766,6 +761,8 @@ A **new action** is a replacement modifier for a standard action, written in the
 **Pivot.** Play a card of a suit different than the leading suit face-up into the follow card zone to emit a pip of the played card.
 
 **Provoke Outrage.** Place an agent onto the outrage slot of the resource type on the player board. If there is no agent in supply, use a placeholder instead. Discard all resources of the outrage type. Discard all Guild cards of the outrage type.
+
+**Ransack the court.** Secure a card that has at least one of the defender's agent, taking all rival agents on the card as trophies instead.
 
 **Rearrange.** Move tokens between resource slots and reception zone any number of time. Then discard all the tokens in the reception zone.
 
@@ -783,9 +780,8 @@ A **new action** is a replacement modifier for a standard action, written in the
 **Resolve.**
 - **Resolve a card.** Execute the imperatives written on that card 
 - **Resolve part of a card.** Execute the imperatives written in that part of the card.
-
-**Resolve a Blight Crisis.** In a system, each fresh Blight deals 3 hits, and each damaged Blight deals 1 hit to ships. First hit Imperial ships, fresh ships first. If no Imperial ships remain, deals each remaining hit to Loyal ships of every player, fresh ships First.
-- **Blight hits Flagship.** Blight deals damage to non-Flagship ships first. When Blight hits a Flagship, it instead hits the rightmost Armor. If no Armor remains, it hits the leftmost Upgrade.
+- **Resolve a Blight Crisis. (c)** In a system, each fresh Blight deals 3 hits, and each damaged Blight deals 1 hit to ships. First hit Imperial ships, fresh ships first. If no Imperial ships remain, deals each remaining hit to Loyal ships of every player, fresh ships First.
+  - **Blight hits Flagship.** Blight deals damage to non-Flagship ships first. When Blight hits a Flagship, it instead hits the rightmost Armor. If no Armor remains, it hits the leftmost Upgrade.
 
 **Return.** Remove a number of pieces and move them back to their supply.
 - **Do as many as possible.**
