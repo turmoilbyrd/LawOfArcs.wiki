@@ -748,8 +748,8 @@ A **new action** is a replacement modifier for a standard action, written in the
 - **Hit a Flagship. (c)** When a Flagship is hit, instead hit a piece on its Flagship board. An Upgrade cannot be hit if it there is an Armor above it. (*If the Flagship board is empty, nothing happens.*)
 
 **Intercept.**
-- **Fresh ships intercept.** When a player is intercepted, they take 1 hit from each defending fresh ship.
-- **Flagship doesn't intercepts by default.** If a Flagship is defending, the attacker instead takes no hit from it.
+- **Fresh ships intercept.** When a player is intercepted, they deal hits to attacking ships equal to defending fresh ships as self-hit.
+- **Flagship doesn't intercepts by default.** If a Flagship is defending, don't count it when calculating the hits for Fresh ships Intercept.
 
 **Lead.** Play a card face-up into the leading card zone to emit all the pips shown on the card.
 
@@ -820,7 +820,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 - **Take a resource.** Put a resource into reception zone. Rearrange.
 - **Take as trophy.** Take a piece and put it in the trophy box.
 
-**Take hits.** Force to deal hits to ships as self-hit.
+**Take hits.** Are dealt hits.
 
 **Use to declare catapult move.**
 
