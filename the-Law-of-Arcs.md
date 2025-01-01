@@ -706,9 +706,9 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Damage.** Short hand for "transition a fresh piece into the damaged state."
 
-**Deal hits.** Assign hits to pieces sequentially, hitting the pieces.
+**Deal hits.** Assign hits to pieces sequentially and hit the pieces.
 
-- **Deal hits to tough pieces.** You must deal 2 hits to a tough piece to hit it.
+- **Deal hits to tough pieces.** Players must assign 2 hits to a tough piece to hit it.
 
 **Declare Ambition.**
 1. Place the ambition marker with the biggest number in an ambition box. Players cannot declare ambition if there is no ambition marker available.
@@ -787,8 +787,8 @@ A **new action** is a replacement modifier for a standard action, written in the
 **Resolve.**
 - **Resolve a card.** Execute the imperatives written on that card 
 - **Resolve part of a card.** Execute the imperatives written in that part of the card.
-- **Resolve a Blight Crisis. (c)** In a system, each fresh Blight deals 3 hits, and each damaged Blight deals 1 hit to ships. First hit Imperial ships, fresh ships first. If no Imperial ships remain, deals each remaining hit to Loyal ships of every player, fresh ships First.
-  - **Blight hits Flagship.** Blight deals damage to non-Flagship ships first. When Blight hits a Flagship, it instead hits the rightmost Armor. If no Armor remains, it hits the leftmost Upgrade.
+- **Resolve a Blight Crisis. (c)** In a system, deals 3 hits per fresh Blight, plus 1 hit per damaged Blight to ships, Imperial ships first, fresh ships first. If no Imperial ships remain, deals the full remaining hits equally to Loyal ships of each player, fresh ships First.
+  - **Blight hits Flagship.** In a Blight Crisis effect, deal hits to non-Flagship ships first. Then deal hits to the rightmost Armor on the Flagship board. Then deal hits to the leftmost Upgrade on the Flagship board.
 
 **Return.** Remove a number of pieces and move them back to their supply.
 - **Do as many as possible.**
