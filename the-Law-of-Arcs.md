@@ -83,7 +83,7 @@ Outlaw is a title. When a player **becomes an Outlaw**, they flip the Regent/Out
 
 #### Flagship rider (c)
 
-Flagship rider is an identity.
+Flagship rider is an identity. A player is a Flagship rider if they have a Flagship piece.
 
 **No building on map.** A Flagship rider cannot build buildings in building slots on the map.
 
@@ -99,7 +99,7 @@ Non-player Faction are not Players.
 
 **Defender.** The Empire can be chosen as defender.
 
-**Imperial Supremacy.**
+#### Imperial Supremacy
 
 1. The Empire controls any system that has any fresh Imperial ship, ignoring player control. The systems controlled by the Empire are called **Empire-controlled** systems.
 
@@ -133,7 +133,7 @@ Non-player Faction are not Players.
 
 ### Zone
 
-A zone is a place that can contain a piece or an object. A zone can contain other zones.
+A zone is a logical object. A zone is a place that can contain a piece or a logical object. (*A zone can contain other zones.*)
 
 **Empty.** A zone that contains nothing is **empty**.
 
