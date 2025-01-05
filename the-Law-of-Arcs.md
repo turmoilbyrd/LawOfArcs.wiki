@@ -1,16 +1,14 @@
 ## Golden Rules
 
-**Structure of a rule.** Each paragraph in this document is a rule. Each rule have a title, written in bold. Each rule may have a paragraph. The rules form a forest structure, which allows each rule to be indexed with a unique number. Bold words in a paragraph are **definitions**.
+**Structure of a rule.** Each paragraph in this document is a rule. Each rule have a title, written in bold. Each rule may have a paragraph. The rules form a forest structure, which allows each rule to be indexed with a unique number.
 
 **Game mode annotation.** Arcs has a few **game modes**, the base game and the campaign game. Some rule are only in effect in one of the game modes. If so, its title will be annotated as: (b) for base game, (c) for campaign game, (2p) for 2 player game, (4p) for 4 player game, (opt) for optional rule. This annotation is not part of a rule's title.
 
 **Clarifications**. Clarifications are text written in italics and parentheses (*like this*) that clarifies a rule, but are not part of the rule. (*This document will be functionally the same if all clarifications are removed.*)
 
-**You.** When a rule uses the word "you", 
-
 **Classes of rules.**
 
-1. **Definition.** This rule defines a term.
+1. **Definition.** This rule defines a term in bold.
 2. **Imperative.** This rule defines an effect that must be executed. (*Some will use the word "must".*) It may refer to a player who must execute it.
   - **Prohibition.** A prohibition defines an effect that must not be executed. A prohibition typically contains the word "cannot".
 3. **Permission.** A permission contains the word "may" or "can". Players can choose to take the action defined in a permission.
@@ -538,7 +536,7 @@ Resolve each card in the Edict row in ascending order.
 Resolve the following effects. These effects have no acting player.
 
 1. **Blight Crises.** Resolve a Blight Crisis effect in each system with Blight.
-2. **Fate Crises.** In turn order, resolve the crisis box of all cards in a player's play area.
+2. **Fate Crises.** In turn order, resolve the crisis box of all cards in players' play areas.
 3. **Court Crises.** The player who resolves the Crisis rolls the event and number dice unless they already rolled them this round. Resolve the Crisis box on each Vox card in the Court from left to right.
    * Resolve Crisis box on attached cards before the base card. If there are multiple attached cards, resolve their Crisis box in the reverse order in the queue.
 
@@ -701,7 +699,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Damage.** Short hand for "transition a fresh piece into the damaged state."
 
-**Deal hits.** Assign hits to pieces sequentially and hit the pieces.
+**Deal hits.** Assign hits to pieces sequentially to hit the pieces.
 
 - **Deal hits to tough pieces.** Players must assign 2 hits to a tough piece to hit it.
 
@@ -815,7 +813,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 - **Take a resource.** Put a resource into reception zone. Rearrange.
 - **Take as trophy.** Take a piece and put it in the trophy box.
 
-**Take hits.** Are dealt hits.
+**Take hits.** Shorthand for "be dealt hits".
 
 **Use to declare catapult move.**
 
@@ -828,4 +826,4 @@ A **new action** is a replacement modifier for a standard action, written in the
 - **Verb A like B**: Perform the action verb on A, follow the same rule as B, but A is not B. Therefore, if an imperative says "Verb all B", it would not apply to A.
 - **Verb A as B**: Perform the action verb on A, follow the same rule as B. A counts as B. Therefore, if an imperative says "Verb all B", it would apply to A.
 - **X to Y**: To take Y action, the acting player must first take X action.
-- **Y by X**: Same as above.
+- **Y by X**: To take Y action, the acting player must first take X action.
