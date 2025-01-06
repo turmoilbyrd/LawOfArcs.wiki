@@ -38,6 +38,10 @@
 
 **Simultaneous effects.** If multiple effects happen simultaneously, and depend on each other, the current player chooses the order of resolution. If no player is taking a turn, the player with initiative chooses.
 
+*live vs as.** *Verb A like B** is a shorthand for "Perform the action verb on A, follow the same rule as B, but A is not B". Therefore, if an imperative says "Verb all B", it would not apply to A. **Verb A as B** is a shorthand for "Perform the action verb on A, follow the same rule as B. A counts as B." Therefore, if an imperative says "Verb all B", it would apply to A.
+
+*to.* If a rule contains **X to Y**, it means to take Y action, the acting player must first take X action. **Y by X** means the same.
+
 ## Players
 
 Arcs can be played by 2, 3, or 4 players. Each player has a color. The colors are Red, White, Yellow, and Blue. Throughout the game, players take turns and execute actions that change the game state. At the end of game, one player becomes the winner.
@@ -143,6 +147,8 @@ A zone is a logical object. A zone is a place that can contain a piece or a logi
 The Map is a zone.
 
 **System.** The map is made up of **systems**. Systems are zones. There are two kinds of systems: **planets** and **gates**. A planet has a **planet resource type**, which can be one of the resource type. A planet has a **planet symbol**, which can be Arrow, Crescent, or Hexagon. A planet may have one or more **building slots**.
+
+**at.** "At" is a shorthand for "in the same system as".
 
 **Cluster.** The map has six **clusters**. Clusters are zones. Each cluster is identified by a **cluster number**, 1 through 6. Each cluster is made up of 1 gate and 3 planets. This allows each planet to be uniquely identified by the combination of cluster number and planet symbol.
 
@@ -709,9 +715,8 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Defend.** (*This effect does nothing by default. But some card rule may modify this effect.*)
 
-**Destroy.** Remove a piece from the map.
+**Destroy.** Return a piece from the map.
 
-- **Destroyed pieces return.** When a piece is destroyed, it returns to supply.
 - **Take Non-Loyal piece as trophies.** When a player destroys a non-Loyal piece, they take the piece as trophy instead.
 - **Destroy a city.** When a city on the map is destroyed, the acting player must
     1. Provoke outrage for the planet type of the system where the city was destroyed.
@@ -783,7 +788,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 - **Resolve a Blight Crisis. (c)** In a system, deals 3 hits per fresh Blight, plus 1 hit per damaged Blight to ships, Imperial ships first, fresh ships first. If no Imperial ships remain, deals the full remaining hits equally to Loyal ships of each player, fresh ships First.
   - **Blight hits Flagship.** In a Blight Crisis effect, deal hits to non-Flagship ships first. Then deal hits to the rightmost Armor on the Flagship board. Then deal hits to the leftmost Upgrade on the Flagship board.
 
-**Return.** Remove a number of pieces and move them back to their supply.
+**Return.** Remove a number of pieces and transfer them back to their supply.
 - **Do as many as possible.**
 
 **Return favors.** Return favors of a players to force them to take a negotiation action you choose, targeting you, in the way you choose. By default, each negotiation action costs 1 favor.
@@ -815,15 +820,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Take hits.** Shorthand for "be dealt hits".
 
-**Use to declare catapult move.**
+**Use to declare catapult move.** (*See Move action*)
 
 - **Loyal starports enables catapult move.** Players can use Loyal starports to declare catapult move.
 - **Free-riding (c).** Players can use a controlled Free starport to declare catapult move
-
-## Glossary
-
-- **at**: in the same system as
-- **Verb A like B**: Perform the action verb on A, follow the same rule as B, but A is not B. Therefore, if an imperative says "Verb all B", it would not apply to A.
-- **Verb A as B**: Perform the action verb on A, follow the same rule as B. A counts as B. Therefore, if an imperative says "Verb all B", it would apply to A.
-- **X to Y**: To take Y action, the acting player must first take X action.
-- **Y by X**: To take Y action, the acting player must first take X action.
