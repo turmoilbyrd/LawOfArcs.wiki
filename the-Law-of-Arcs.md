@@ -190,7 +190,7 @@ The Court is a zone. The court contains the court deck, the card row, and the co
 
 ### General Supply
 
-The **general supply**, or **the supply**, is a zone that contains other supplies. (*Despite its name, the General Supply is not itself a supply by the strict definition.*)
+The **general supply**, or **the supply**, is a zone that contains other supplies. (*Despite its name, the general supply is not itself a supply by definition.*)
 
 **Resource supplies.** The supplies for the five resources are in the general supply by default.
 
