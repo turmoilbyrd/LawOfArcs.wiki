@@ -18,7 +18,7 @@
    3. **No self-triggering.** If a card contains a modifier for secure, the action that secures the card does not trigger this modifier.
    4. **Replacement modifier.** Some modifiers have the structure "When A, instead B". If it applies, the new effect B replaces the original effect A that triggered the modifier. The parent effect of A is still the parent effect of B. Other modifiers that check for effect A no longer apply. Instead, modifiers that check for effect B apply.
 
-**Combining rules.** If two rules that are in effect contradict, one must supersede the other. If a rule is superseded, it is no longer in effect. A rule written on a card supersedes a rule written in this document, and a rule that uses the term "instead" supersedes a rule that does not, but a rule that uses the term "cannot" is absolute. An absolute rule supersedes other rules, unless another rule uses the term "ignore" and refer to its title.
+**Combining rules.** If two rules that are in effect contradict, one must supersede the other. If a rule is superseded, it is no longer in effect. A rule written on a card supersedes a rule written in this document, and a rule that uses the term "instead" supersedes a rule that does not, and a rule that does not uses the term "by default" supersedes a rule that does, but a rule that uses the term "cannot" is absolute. An absolute rule supersedes other rules, unless another rule uses the term "ignore" and refer to its title.
 
 **The Law.** The combination of all rules that are in effect is **the Law of Arcs**, or **the Law** for short. Players must follow the Law.
 
@@ -136,11 +136,21 @@ Non-player Faction are not Players.
 
 ### Zone
 
-A zone is a logical object. A zone is a place that can contain a piece or a logical object. (*A zone can contain other zones.*)
+A zone is a logical object. A zone is a place that can contain a piece or a logical object. (*A zone can contain other zones.*). If the content of a zone is hidden, the zone is a **hidden zone**.
 
 **Empty.** A zone that contains nothing is **empty**.
 
 **Deck.** A deck is a zone that contains cards. The content of a deck is hidden and ordered.
+
+**Discard pile.** A discard pile is a zone that contains card. The content of a discard pile is ordered.
+
+#### Supply
+
+A supply is a zone that contain one type of pieces. Pieces are in their supply by default.
+
+**Unique.** At any time, for a type of piece, there can only be one supply.
+
+**Supply on card.** If a rule says "hold" or "keep" a supply on a card, and the supply is in the general supply or in a play area, that supply is on that card instead. (*If that card is scrapped, discarded, or in the Court, that supply is back where it was by default.*)
 
 ### The Map
 
@@ -176,7 +186,15 @@ The Court is a zone. The court contains the court deck, the card row, and the co
 
 **Imperial Council card (c).** The Imperial Council card has two sides, called the **In Session** side and **Council Decided** side. While the Imperial Council card is on its Council Decided side, it cannot be influenced or secured. When the Imperial Council card is secured, flip it to its Council Decided side and place it in the card play area, and it is not refilled.
 
-**Discard pile.** The discard pile is a zone. It is public and ordered.
+**Court Discard pile.** This is a public discard pile.
+
+### General Supply
+
+The **general supply**, or **the supply**, is a zone that contains other supplies. (*Despite its name, the General Supply is not itself a supply by the strict definition.*)
+
+**Resource supplies.** The supplies for the five resources are in the general supply by default.
+
+**Pieces of non-player factions.** The general supply also contains the supplies for pieces of non-player factions.
 
 ### Common Law booklet (c)
 
@@ -207,7 +225,7 @@ The ambition display is a zone. It contains ambition markers and ambition boxes.
 
 ### Hand
 
-Hands are hidden zones. Each player has a hand of action cards.
+A hand is zone that contains action cards. Each player has a hand, its content is private to the player.
 
 ### Card Play Area
 
@@ -219,7 +237,7 @@ The card play area is a zone. It contains the zero marker, the leading card zone
 
 **Zero Marker.** The zero marker is a black cardboard with a "0" written on it. When the zero marker is placed on top of the leading card, the number of the leading card is 0.
 
-**Action discard pile.** It is a hidden deck.
+**Action discard pile.** It is a deck. It is also treated as a hidden discard pile.
 
 **Split discard pile (opt).** Ignore the action card discard pile rule. There are two action card discard piles, one face-up, one face-down. The cards in the face-up discard pile is public information; the cards in the face-down discard pile is hidden information.
 
@@ -241,7 +259,9 @@ Each player has a score called **power**. The power track can represent power sc
 
 A play area is a zone. Each player has a play area. A play area contains the player board, the ship supply, the agent supply, the starport supply, the card tableau, and sometimes a Flagship board.
 
-**Resources.** A player has all the resources in their play area.
+**Loyal piece supplies.** A player's play area contains the supplies for their loyal pieces.
+
+**Has resources.** A player **has** all the resources in their play area.
 
 **Resource icons.** The number of **resource icon** a player has is the number of resource in their play area plus the number of guild cards of that resource type. 
 
@@ -279,7 +299,7 @@ A resource slot is a zones that contain up to 1 token.
 
 **Unlimited.** Some card resource slots are **unlimited**. They count as infinite number of resource slots that are all the same.
 
-**Frozen.** A resource slot can be **frozen**, which means the token it holds cannot spent, discarded, or returned, except when an effect explicitly refers to the resource slots or the card containing the resource slots. (*They cannot be discarded even when provoking outrage. They can still be stolen, taken, or scrapped. An example of explicit reference is [Policy of War](https://cards.ledergames.com/card/ARCS-AID03), which explicitly refers to the Imperial Trust.*)
+**Frozen.** A resource slot can be **frozen**, which means the token it contains cannot be spent, discarded, or returned, except when an effect explicitly refers to the resource slots or the card containing the resource slots. (*They cannot be discarded even when provoking outrage. They can still be stolen, taken, or scrapped. An example of explicit reference is [Policy of War](https://cards.ledergames.com/card/ARCS-AID03), which explicitly refers to the Imperial Trust.*)
 
 **Player board resource slots.** Each uncovered resource slots on the player board can hold 1 resource token. The raid cost is indicated by the key symbol(s) above it.
 
@@ -722,12 +742,16 @@ A **new action** is a replacement modifier for a standard action, written in the
     1. Provoke outrage for the planet type of the system where the city was destroyed.
     2. If they destroyed a rival city, ransack the court against the rival.
 
+**Discard.**
+- **Discard a resource.** Return target resource from a resource slot to supply.
+- **Discard a card.** Place target card into its discard pile. 
+
 **Enforce policy (c).** Resolve a Policy Edict card that is in effect.
 
 **Flip the Imperial Council to In Session. (c)** If the Imperial Council card is on its Council Decided side, flip it to In Session side. If the card is placed in the card play area, return it to Court. 
 
 **Gain**.
-  - **Gain a resource.** Place a resource in the reception zone. Rearrange.
+  - **Gain a resource.** Place a resource into the reception zone. Rearrange.
   - **Gain a card.** Take a card from its deck.
 
 **Give.** Transfer a piece into another player's play area.
@@ -805,7 +829,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 
 **Spend.**
 
-- **Spend a resource.** Return target resource to its supply.
+- **Spend a resource.** Return target resource from a resource slot to supply.
 
 **Steal.** Take target piece from another player's play area.
 
