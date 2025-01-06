@@ -162,7 +162,7 @@ The Map is a zone.
 
 **Cluster.** The map has six **clusters**. Clusters are zones. Each cluster is identified by a **cluster number**, 1 through 6. Each cluster is made up of 1 gate and 3 planets. This allows each planet to be uniquely identified by the combination of cluster number and planet symbol.
 
-**Out-of-play systems.** Some systems can be out-of-order. Pieces cannot be placed in or moved into an out-of-order system.
+**Out-of-play systems.** Some systems can be out-of-play, indicated by out-of-play markers. Pieces cannot be placed in or moved into an out-of-play system.
 
 **Control.** Each system can be **controlled** by a player, a Non-player factions, or not controlled by anyone. A player controls a system if the number of their fresh Loyal ships in the system is greater than the number of fresh Loyal ships belonging to any other players. (*The Empire ignores this rule.*) If a system is controlled by a player, all the pieces in the system are controlled by the player. If a system is not controlled by a player and is controlled by a rival or a non-player faction, it is said to be **blockaded** for that player.
 
