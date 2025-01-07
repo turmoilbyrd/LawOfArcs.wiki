@@ -231,6 +231,8 @@ A hand is zone that contains action cards. Each player has a hand, its content i
 
 The card play area is a zone. It contains the zero marker, the leading card zone, the following card zone, the action discard pile, and the resource limbo zone.
 
+**Public except face-down.** If a card is placed face-down in the card play area, its other face is private information to the player who played it. 
+
 **Leading card zone.** This holds up to one card. The card in this zone is called the **leading card**. Its suit is called the **leading suit**.
 
 **Following card zone.**
