@@ -233,7 +233,7 @@ The card play area is a zone. It contains the zero marker, the leading card zone
 
 **Public except face-down.** If a card is placed face-down in the card play area, its other face is private information to the player who played it. 
 
-**Leading card zone.** This holds up to one card. The card in this zone is called the **leading card**. Its suit is called the **leading suit**.
+**Leading card zone.** This holds up to one action card. The action card in this zone is called the **leading card**. Its suit is called the **leading suit**.
 
 **Following card zone.**
 
@@ -241,7 +241,7 @@ The card play area is a zone. It contains the zero marker, the leading card zone
 
 **Action discard pile.** It is a deck. It is also treated as a hidden discard pile.
 
-**Split discard pile (opt).** Ignore the action card discard pile rule. There are two action card discard piles, one face-up, one face-down. The cards in the face-up discard pile is public information; the cards in the face-down discard pile is hidden information.
+**Split discard pile (opt).** Ignore the Action discard pile rule. There are two action card discard piles, one face-up, one face-down. The cards in the face-up discard pile are public information; the cards in the face-down discard pile are hidden information. Discard face-down action cards in the Following card zone into the face-down discard pile; discard other action cards into the face-up discard pile.
 
 **Resource limbo zone.** This contains resources.
 
@@ -497,7 +497,7 @@ In campaign games, each A or B Fate has up to 2 Grand Ambitions in Act III. When
 2. Clockwise, each player who has a card in hand takes a turn.
 3. **Check Initiative.** If initiative was seized, it becomes unseized. Otherwise, initiative is given to the player who surpassed with the highest card. If nobody surpassed, the initiative player keeps the initiative.
 4. **Resolve Council or Event (c)**
-5. **Discard Cards & Check for New Round.** Discard all cards in the leading card zone and following card zone face-down into the action discard pile. If any players have any action cards left in their hand, start the next round. Otherwise, enter the End of Chapter phase.
+5. **Discard Cards & Check for New Round.** Resolve effects that happen at end of round. Discard all cards in the card play area. If any players have any action cards left in their hand, start the next round. Otherwise, enter the End of Chapter phase.
 
 ### Turn
 
