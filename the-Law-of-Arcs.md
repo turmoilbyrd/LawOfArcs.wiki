@@ -28,9 +28,9 @@
 
 **Rollback.** In general, as long as an action does not reveal new knowledge information to the acting player, it can be undone with the consent of other players.
 
-**Piece Limits.** All component supplies are limited, unless explicitly defined as **unlimited**.
+**Piece Limits.** All component supplies are limited, unless explicitly defined as **unlimited**. When a piece must be placed from an unlimited supply but the physical supply is empty, place a placeholder instead.
 
-**Placeholder.** If an action used a placeholder for a piece, replace it with the real piece as soon as its supply becomes available.
+**Placeholder.** If an effect placed a placeholder for a piece, replace it with the real piece as soon as its supply becomes available.
 
 **Do as Many as Possible.** If an imperative requires a player to place or return more pieces than possible, do the maximum possible.
 
@@ -112,7 +112,7 @@ Non-player Faction are not Players.
 
 **Pieces.** The Blight has 24 blight tokens.
 
-**Empty supply.** If a Blight must be placed but the supply is empty, take it from the player with the most Blight trophies.
+**Empty supply.** If a Blight must be placed but the supply is empty, take it from the player with the most Blight trophies, ignoring Do As Much As Possible.
 
 **Defender.** The Blight can be chosen as defender.
 
