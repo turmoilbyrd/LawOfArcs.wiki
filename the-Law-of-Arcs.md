@@ -718,6 +718,7 @@ A **new action** is a replacement modifier for a standard action, written in the
 - **Cannot activate Flagship building.** Players cannot activate Flagship buildings.
 
 **Capture.** Take a piece and place it in the captive box.
+- **Capture an agent from supply.** Place an agent into the captive box.
 
 **Change policy (c).** Choose a different Policy Edict card to be in effect.
 
