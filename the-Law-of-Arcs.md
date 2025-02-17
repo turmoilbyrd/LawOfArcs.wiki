@@ -26,7 +26,7 @@
 
 **Sequential.** In general, actions are executed in sequential order, unless a rule uses the term "simultaneous" or "simultaneously".
 
-**Rollback.** In general, as long as an action does not reveal new knowledge information to the acting player, it can be undone with the consent of other players.
+**Rollback.** In general, as long as an action does not reveal new information to the acting player, it can be undone with the consent of other players.
 
 **Piece Limits.** All component supplies are limited, unless explicitly defined as **unlimited**. When a piece must be placed from an unlimited supply but the physical supply is empty, place a placeholder instead.
 
