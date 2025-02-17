@@ -38,7 +38,7 @@
 
 **Simultaneous effects.** If multiple effects happen simultaneously, and depend on each other, the current player chooses the order of resolution. If no player is taking a turn, the player with initiative chooses.
 
-**Like vs. As.** *Verb A like B** is a shorthand for "Perform the action verb on A, follow the same rule as B, but A is not B". Therefore, if an imperative says "Verb all B", it would not apply to A. **Verb A as B** is a shorthand for "Perform the action verb on A, follow the same rule as B. A counts as B." Therefore, if an imperative says "Verb all B", it would apply to A.
+**Like vs. As.** *Verb A like B* is a shorthand for "Perform the action verb on A, follow the same rule as B, but A is not B". Therefore, if an imperative says "Verb all B", it would not apply to A. *Verb A as B* is a shorthand for "Perform the action verb on A, follow the same rule as B. A counts as B." Therefore, if an imperative says "Verb all B", it would apply to A.
 
 **X to Y.** If a rule contains **X to Y**, it means to take Y action, the acting player must first take X action. **Y by X** means the same.
 
