@@ -677,13 +677,13 @@ Place an agent on target base card in the Court.
 
 ##### Secure
 
-1. Choose target base card in the Court.
-2. Resolve its *When Secured* effects, if any.
-3. Capture rival agents on the card.
-4. Take the card.
-5. Draw a card from the court deck to refill.
+0. Choose target card in the court.
+1. Resolve its *When Secured* effects, if any. (*This can modify subsequent steps.*)
+2. Capture rival agents on the card; return Loyal agents.
+3. Take the card.
+4. If it is a base card, draw a card from the court deck to refill.
 
-**Secure by majority.** Players can secure a card if they have more (and non-zero) Loyal agents on that card than any other players.
+**Secure by plurality.** Players can secure a card if they have more (and non-zero) Loyal agents on that card than any other players.
 
 #### Prelude actions
 
