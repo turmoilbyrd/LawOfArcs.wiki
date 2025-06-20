@@ -319,11 +319,11 @@ The initiative marker is a wooden piece.
 
 **Unseized / Seized.** The initiative marker has two states, unseized or seized. The seized state is shown by lying down the initiative marker.
 
-**Initiative player.** The player who cseiurrently holds the initiative is the **initiative player**.
+**Initiative player.** The player who currently holds the initiative is the **initiative player**.
 
 #### Tokens
 
-**Attach.** Some tokens can be attached to other tokens. (*e.g. Seat tokens can be attached to building tokens.*)
+**Attach.** Some tokens can be attached to other tokens. (*e.g. Seat tokens can be attached to building tokens.*) When you do, place the tokens touching each other.
 
 ##### Buildings
 
