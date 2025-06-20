@@ -54,7 +54,7 @@ Arcs can be played by 2, 3, or 4 players. Each player has a color. The colors ar
 
 Players can have identities. If a player has an identity, rules applying to that identity apply to the player.
 
-**Titles (c).** Titles are identities represented by cards. A title card contains rules that apply to the title. A player has a title while the title card is their play area.
+**Titles (c).** Titles are identities represented by cards. A title card contains rules that apply to the title. A player has a title while the title card is in their play area.
 
 #### The First Regent (c)
 
